@@ -1,0 +1,2425 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 3: Sports and Activities - Phonics (صفحة 24)</title>
+    <!-- تحميل مكتبة Tailwind CSS للتصميم العصري المتجاوب -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تحميل خطوط عربية وإنجليزية واضحة ومناسبة للأطفال -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #ecfeff;
+            background-image:
+                radial-gradient(at 8% 10%, rgba(20, 184, 166, 0.30) 0px, transparent 48%),
+                radial-gradient(at 92% 12%, rgba(56, 189, 248, 0.28) 0px, transparent 50%),
+                radial-gradient(at 88% 85%, rgba(251, 191, 36, 0.28) 0px, transparent 48%),
+                radial-gradient(at 12% 88%, rgba(244, 114, 182, 0.22) 0px, transparent 48%),
+                url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Ccircle cx='36' cy='36' r='2' fill='%230d9488' fill-opacity='0.08'/%3E%3Ccircle cx='10' cy='10' r='1.5' fill='%230284c7' fill-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E");
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        .en-text {
+            font-family: 'Fredoka', 'Inter', sans-serif;
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        /* حركات لطيفة وحيوية للأطفال */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.85); opacity: 0.9; }
+            50% { transform: scale(1.24); opacity: 0.2; }
+            100% { transform: scale(0.85); opacity: 0.9; }
+        }
+        .speaking-ring {
+            animation: pulse-ring 1.4s infinite ease-in-out;
+        }
+
+        @keyframes float-gentle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-4px); }
+        }
+        .animate-float {
+            animation: float-gentle 3.8s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: float-gentle 4.4s ease-in-out 1.1s infinite;
+        }
+
+        @keyframes bubble-rise {
+            0% { transform: translateY(18px) scale(0.85); opacity: 0; }
+            30% { opacity: 0.5; }
+            100% { transform: translateY(-48px) scale(1.1); opacity: 0; }
+        }
+        .bubble-dot {
+            animation: bubble-rise 4.5s infinite ease-in;
+        }
+
+        @keyframes pop-celebrate {
+            0% { transform: scale(0.92); }
+            45% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .pop-success {
+            animation: pop-celebrate 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20% { transform: translateX(-7px); }
+            40% { transform: translateX(7px); }
+            60% { transform: translateX(-5px); }
+            80% { transform: translateX(5px); }
+        }
+        .shake {
+            animation: shake 0.45s ease-in-out;
+        }
+
+        /* أزرار لمسية ثلاثية الأبعاد مناسبة للأطفال والشاشات الذكية */
+        .tactile-btn {
+            transition: transform 0.16s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.16s ease, filter 0.16s ease;
+            cursor: pointer;
+        }
+        .tactile-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.03);
+        }
+        .tactile-btn:active {
+            transform: translateY(2px) scale(0.97);
+        }
+
+        .clickable-phrase {
+            cursor: pointer;
+            transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+        .clickable-phrase:hover {
+            transform: translateY(-2px);
+        }
+
+        /* تظليل البطاقة أو السطر النشط أثناء قراءة المعلمة */
+        .active-reading-box {
+            background-color: #fefce8 !important;
+            border-color: #f59e0b !important;
+            box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.35), 0 18px 28px -6px rgba(245, 158, 11, 0.28) !important;
+            transform: scale(1.02) translateY(-2px) !important;
+            transition: all 0.25s ease;
+            position: relative;
+            z-index: 20;
+        }
+        .active-reading-text {
+            background: linear-gradient(120deg, #fde047 0%, #fef08a 100%);
+            padding: 2px 10px;
+            border-radius: 10px;
+            color: #78350f !important;
+            box-decoration-break: clone;
+            -webkit-box-decoration-break: clone;
+            transition: all 0.25s ease;
+        }
+
+        .selected-match-card {
+            background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%) !important;
+            border-color: #f59e0b !important;
+            box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.32), 0 10px 18px -4px rgba(245, 158, 11, 0.25) !important;
+            transform: scale(1.03);
+        }
+
+        /* بطاقة زجاجية فاخرة */
+        .storybook-card {
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            box-shadow: 0 12px 30px -10px rgba(15, 23, 42, 0.08), 0 4px 10px -4px rgba(13, 148, 136, 0.09);
+        }
+
+        /* خطوط التوصيل SVG المتحركة */
+        .match-svg-line {
+            stroke-dasharray: 520;
+            stroke-dashoffset: 520;
+            animation: draw-line 0.65s ease-out forwards;
+        }
+        @keyframes draw-line {
+            to { stroke-dashoffset: 0; }
+        }
+
+        /* إخفاء شريط التمرير مع إبقاء الشريط العلوي في سطر واحد */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* قصاصات الاحتفال */
+        .confetti-piece {
+            position: fixed;
+            top: -12px;
+            width: 10px;
+            height: 16px;
+            border-radius: 3px;
+            z-index: 120;
+            pointer-events: none;
+            animation: confetti-fall 2.6s linear forwards;
+        }
+        @keyframes confetti-fall {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            85% { opacity: 1; }
+            100% { transform: translateY(105vh) rotate(560deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-800 pb-24">
+
+    <!-- ========================================== -->
+    <!-- الشريط العلوي الثابت: العنوان + نجوم الإنجاز + المعلمة الصوتية (في سطر واحد) -->
+    <!-- ========================================== -->
+    <header class="sticky top-0 z-50 bg-white/88 backdrop-blur-xl shadow-md border-b border-teal-100/90">
+        <div class="max-w-7xl mx-auto px-2.5 sm:px-4 py-2 flex flex-nowrap items-center justify-between gap-2 overflow-x-auto no-scrollbar">
+            <!-- عنوان الدرس وعداد النجوم -->
+            <div class="flex flex-nowrap items-center gap-1.5 sm:gap-2 shrink-0">
+                <button type="button" onclick="speakText('Unit 3. Sports and Activities. Phonics.')" class="tactile-btn bg-gradient-to-r from-teal-600 via-cyan-600 to-sky-600 text-white px-3 sm:px-4 py-1.5 rounded-full font-bold text-xs sm:text-sm md:text-base shadow-[0_3px_0_#0f766e] flex items-center gap-1.5 whitespace-nowrap shrink-0" title="اضغط لسماع العنوان">
+                    <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-white/20 flex items-center justify-center text-[11px] shrink-0">
+                        <i class="fa-solid fa-headphones-simple text-amber-200"></i>
+                    </span>
+                    <span class="en-text tracking-wide">Unit 3: Phonics</span>
+                    <i class="fa-solid fa-ear-listen text-teal-100 text-xs sm:text-sm"></i>
+                </button>
+
+                <!-- عداد نجوم الإنجاز الحي (4 توصيل + 3 توصيل + 4 إكمال + 1 حكمة = 12 نجمة) -->
+                <div id="star-progress-pill" class="flex items-center gap-1.5 bg-gradient-to-r from-amber-50 to-yellow-50 border-2 border-amber-300/90 px-2.5 py-1 rounded-full shadow-sm whitespace-nowrap shrink-0">
+                    <i class="fa-solid fa-star text-amber-400 text-sm sm:text-base drop-shadow-sm"></i>
+                    <span class="text-[11px] sm:text-xs font-extrabold text-amber-900">النجوم:</span>
+                    <span id="stars-score-text" class="en-text text-xs sm:text-sm font-black text-amber-700">0 / 12</span>
+                    <div class="hidden xl:block w-14 h-2 bg-amber-200/80 rounded-full overflow-hidden">
+                        <div id="stars-progress-bar" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full transition-all duration-500" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- مؤشر المعلمة الصوتية (نفس نظام الصوت التعليمي الهادئ 100%) -->
+            <div id="teacher-status-box" class="flex flex-nowrap items-center gap-1.5 bg-gradient-to-r from-teal-50 to-cyan-50 border border-teal-200/90 px-2 sm:px-2.5 py-1 rounded-full shadow-inner shrink-0">
+                <div class="relative flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-gradient-to-br from-teal-500 to-cyan-600 text-white shrink-0 shadow-sm">
+                    <span id="teacher-pulse" class="hidden absolute inset-0 rounded-full bg-teal-400 speaking-ring"></span>
+                    <i class="fa-solid fa-chalkboard-user relative z-10 text-xs sm:text-sm"></i>
+                </div>
+                <div class="flex flex-nowrap items-center gap-1.5 text-[11px] text-teal-800 font-bold">
+                    <span class="hidden lg:inline whitespace-nowrap">الصوت:</span>
+                    <select id="teacher-voice-select" onchange="changeTeacherVoice(this.value)" class="bg-white border border-teal-300 rounded-xl px-1.5 sm:px-2 py-0.5 text-[10px] sm:text-[11px] font-bold text-teal-950 focus:outline-none focus:ring-2 focus:ring-teal-400 cursor-pointer max-w-[135px] sm:max-w-[185px] md:max-w-none truncate">
+                        <option value="calm-female" selected>معلمة هادئة (صوت تعليمي 0.76x)</option>
+                        <option value="calm-male">معلم هادئ (صوت تعليمي 0.76x)</option>
+                    </select>
+                    <button type="button" onclick="toggleSpeechSpeed()" id="speed-toggle-btn" class="bg-white hover:bg-teal-100 border border-teal-300 rounded-xl px-2 py-0.5 text-[10px] sm:text-[11px] font-bold text-teal-950 transition cursor-pointer flex items-center gap-1 whitespace-nowrap shrink-0" title="تبديل سرعة النطق للتدريب">
+                        <i class="fa-solid fa-gauge-high text-teal-600"></i>
+                        <span id="speed-label">هادئ (0.76x)</span>
+                    </button>
+                </div>
+                <button type="button" onclick="stopAudio()" id="stop-audio-btn" class="hidden bg-rose-500 hover:bg-rose-600 text-white px-2.5 py-1 rounded-full text-[11px] font-bold transition shadow-sm cursor-pointer whitespace-nowrap shrink-0">
+                    <i class="fa-solid fa-stop"></i> إيقاف
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- مؤشر القراءة الحي -->
+    <div id="liveReadingToast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 bg-slate-900/95 backdrop-blur-md text-white px-5 py-2.5 rounded-2xl shadow-2xl border border-teal-400/40 flex items-center gap-3 transition-all duration-300 opacity-0 pointer-events-none translate-y-8 max-w-[94vw]">
+        <div class="w-3 h-3 rounded-full bg-emerald-400 animate-ping flex-shrink-0"></div>
+        <div class="truncate" dir="ltr">
+            <span id="toastRateLabel" class="text-[11px] text-teal-300 block font-sans">Calm Educational Voice (0.76x):</span>
+            <span id="toastWord" class="en-text font-black text-amber-300 text-base sm:text-lg tracking-wide">...</span>
+        </div>
+    </div>
+
+    <!-- صندوق الإشعارات اللطيف للأطفال -->
+    <div id="toast-message" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 z-50 hidden bg-gradient-to-r from-slate-900 to-teal-950 text-white px-6 py-3 rounded-2xl shadow-2xl border border-amber-400/40 font-bold text-sm flex items-center gap-2.5 transition-all max-w-[92vw]">
+        <i class="fa-solid fa-sparkles text-amber-400 text-base"></i>
+        <span id="toast-text">أحسنت!</span>
+    </div>
+
+    <!-- المحتوى الرئيسي للدرس -->
+    <main class="max-w-7xl mx-auto px-3.5 sm:px-5 pt-6 space-y-9">
+
+        <!-- ========================================== -->
+        <!-- بطاقة الترحيب البصرية (Hero Banner) لصفحة 24 -->
+        <!-- ========================================== -->
+        <section class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-600 via-cyan-600 to-sky-700 text-white shadow-xl border-2 border-white/60 p-5 sm:p-7">
+            <!-- فقاعات لطيفة في الخلفية -->
+            <span class="bubble-dot absolute bottom-2 left-12 w-4 h-4 rounded-full bg-white/25"></span>
+            <span class="bubble-dot absolute bottom-4 left-36 w-2.5 h-2.5 rounded-full bg-white/30" style="animation-delay: 1.2s;"></span>
+            <span class="bubble-dot absolute bottom-1 right-24 w-5 h-5 rounded-full bg-white/20" style="animation-delay: 2.1s;"></span>
+            <span class="bubble-dot absolute bottom-5 right-52 w-3 h-3 rounded-full bg-amber-200/35" style="animation-delay: 0.6s;"></span>
+
+            <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-5">
+                <div class="space-y-2.5 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md border border-white/30 px-3.5 py-1 rounded-full text-xs sm:text-sm font-extrabold">
+                        <i class="fa-solid fa-wand-magic-sparkles text-amber-300"></i>
+                        <span>الوحدة الثالثة • الصوتيات • الصفحة 24</span>
+                    </div>
+                    <h1 class="text-3xl sm:text-5xl font-black leading-tight drop-shadow-sm flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+                        <span class="en-text tracking-wide cursor-pointer" onclick="speakText('Phonics')">Phonics</span>
+                        <span class="en-text inline-block bg-amber-300 text-teal-950 px-3.5 py-0.5 rounded-2xl text-lg sm:text-2xl shadow-md cursor-pointer" onclick="speakText('oy, oi, ere, air, ear')">oy • oi • ere • air • ear</span>
+                    </h1>
+                </div>
+
+                <!-- بطاقتان سريعتان متوسّطتان لتشغيل أصوات التمرينين 1 و 2 -->
+                <div dir="ltr" class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+                    <button type="button" onclick="playAllEx1Words()" class="tactile-btn bg-white/95 hover:bg-white text-teal-700 rounded-2xl px-5 py-3.5 shadow-[0_4px_0_rgba(15,23,42,0.18)] grid grid-cols-1 place-items-center text-center gap-2 min-w-[205px]">
+                        <span class="en-text inline-flex items-center justify-center gap-1.5 text-base font-black leading-none">
+                            <i class="fa-solid fa-volume-high text-teal-600"></i>
+                            <span>oy &amp; oi Sounds</span>
+                        </span>
+                        <span dir="rtl" class="block w-full text-center text-xs sm:text-sm font-bold text-slate-500 leading-none">استمع لكلمات (oy / oi)</span>
+                    </button>
+                    <button type="button" onclick="playAllEx2Words()" class="tactile-btn bg-amber-300 hover:bg-amber-200 text-teal-950 rounded-2xl px-5 py-3.5 shadow-[0_4px_0_#b45309] grid grid-cols-1 place-items-center text-center gap-2 min-w-[205px]">
+                        <span class="en-text inline-flex items-center justify-center gap-1.5 text-base font-black leading-none">
+                            <i class="fa-solid fa-ear-listen text-rose-600"></i>
+                            <span>ere • air • ear</span>
+                        </span>
+                        <span dir="rtl" class="block w-full text-center text-xs sm:text-sm font-bold text-amber-950 leading-none">استمع لكلمات (ere / air / ear)</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الأول (تمرين 1): Listen, say, and match. (oy / oi) — CD1 34 -->
+        <!-- ========================================== -->
+        <section class="storybook-card rounded-[2rem] border-2 border-teal-200/90 overflow-hidden">
+            <!-- رأس التمرين الأول -->
+            <div dir="ltr" class="bg-gradient-to-r from-teal-600 via-cyan-600 to-sky-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3 clickable-phrase" onclick="speakText('1. Listen, say, and match.')">
+                    <span class="bg-white text-teal-700 w-10 h-10 rounded-2xl flex items-center justify-center font-black text-xl shadow-md shrink-0 en-text">1</span>
+                    <div>
+                        <h2 class="en-text text-lg sm:text-2xl font-extrabold tracking-wide leading-snug">Listen, say, and match.</h2>
+                        <span class="text-xs text-teal-100 font-bold flex items-center gap-1.5 mt-0.5">
+                            <span class="bg-white/20 px-2 py-0.5 rounded-md en-text">CD1 34</span>
+                            <span dir="rtl">• صوت (<span class="en-text">oy / oi</span>) وتوصيل الكلمات بصورها الصحيحة</span>
+                        </span>
+                    </div>
+                </div>
+                <button type="button" dir="rtl" onclick="playAllEx1Words()" class="tactile-btn ml-auto bg-amber-300 hover:bg-amber-200 text-teal-950 px-4 py-2 rounded-full text-xs sm:text-sm font-black flex items-center gap-2 shadow-[0_3px_0_#0f766e]">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <span>استمع للكلمات (4)</span>
+                </button>
+            </div>
+
+            <!-- شريط أدوات التوصيل للتمرين 1 -->
+            <div class="bg-teal-50/85 border-b border-teal-100 px-5 py-3 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm font-bold text-teal-950">
+                <div class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                        <i class="fa-solid fa-bezier-curve"></i>
+                    </span>
+                    <span>اضغط على الكلمة بالأسفل ثم على صورتها الصحيحة بالأعلى لرسم خط التوصيل (أو العكس):</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <span class="bg-white border-2 border-teal-200 px-3 py-1 rounded-xl text-xs font-extrabold">
+                        التوصيل: <span id="ex1-match-count" class="en-text text-teal-600 font-black">0 / 4</span>
+                    </span>
+                    <button type="button" onclick="solveAllEx1()" class="tactile-btn bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1.5 rounded-xl text-xs font-extrabold flex items-center gap-1 shadow-[0_3px_0_#047857]">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>وصّل الكل</span>
+                    </button>
+                    <button type="button" onclick="resetEx1()" class="tactile-btn bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 px-3 py-1.5 rounded-xl text-xs font-extrabold flex items-center gap-1 shadow-[0_2px_0_#cbd5e1]">
+                        <i class="fa-solid fa-rotate-right"></i>
+                        <span>إعادة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- لوحة التوصيل التفاعلية للتمرين 1 -->
+            <div id="ex1-match-board" dir="ltr" class="relative p-5 sm:p-8 bg-gradient-to-b from-teal-50/35 to-white">
+                <svg id="ex1-lines-svg" class="absolute inset-0 w-full h-full pointer-events-none z-10 overflow-visible"></svg>
+
+                <div class="relative z-20 space-y-12 sm:space-y-16">
+                    <!-- صف الصور الأربع في الأعلى (نفس ترتيب كتاب الطالب: coin, boy, point, toy) -->
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+
+                        <!-- صورة 1: coin (الريال السعودي المعدني ثنائي اللون مطابق تماماً للصورة المرفقة) -->
+                        <div id="ex1-pic-coin" onclick="handleEx1PictureClick('coin', this)" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-amber-50/45 rounded-[1.6rem] border-2 border-slate-200 hover:border-amber-400 p-3.5 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                            <div class="w-full h-40 sm:h-44 flex items-center justify-center">
+                                <!-- SVG: Saudi One Riyal Bi-Metallic Coin -->
+                                <svg viewBox="0 0 220 220" preserveAspectRatio="xMidYMid meet" class="w-36 h-36 sm:w-40 sm:h-40 animate-float group-hover:scale-105 transition-transform drop-shadow-md">
+                                    <defs>
+                                        <linearGradient id="p24GoldRim" x1="15%" y1="10%" x2="85%" y2="90%">
+                                            <stop offset="0%" stop-color="#f8e8a6"/>
+                                            <stop offset="32%" stop-color="#d8b86b"/>
+                                            <stop offset="68%" stop-color="#c39c4b"/>
+                                            <stop offset="100%" stop-color="#9e782e"/>
+                                        </linearGradient>
+                                        <linearGradient id="p24GoldRing" x1="20%" y1="12%" x2="80%" y2="88%">
+                                            <stop offset="0%" stop-color="#f3df9b"/>
+                                            <stop offset="48%" stop-color="#d6b66f"/>
+                                            <stop offset="100%" stop-color="#ba9449"/>
+                                        </linearGradient>
+                                        <radialGradient id="p24SilverCore" cx="38%" cy="32%" r="70%">
+                                            <stop offset="0%" stop-color="#f8fafc"/>
+                                            <stop offset="45%" stop-color="#d5dbe2"/>
+                                            <stop offset="82%" stop-color="#bfc7d0"/>
+                                            <stop offset="100%" stop-color="#9aa4b0"/>
+                                        </radialGradient>
+                                        <clipPath id="p24LeftPatternClip">
+                                            <path d="M110,12 A98,98 0 0,0 110,208 L110,174 A64,64 0 0,1 110,46 Z"/>
+                                        </clipPath>
+                                        <!-- مسار النص العربي المقوّس على الجانب الأيمن للحلقة الذهبية -->
+                                        <path id="p24KsaArc" d="M 156,42 A 80,80 0 0,1 154,180"/>
+                                    </defs>
+
+                                    <!-- الحافة الخارجية المعدنية الذهبية للريال السعودي -->
+                                    <circle cx="110" cy="110" r="102" fill="url(#p24GoldRim)" stroke="#7c5d20" stroke-width="2.6"/>
+                                    <circle cx="110" cy="110" r="96" fill="url(#p24GoldRing)" stroke="#9a752b" stroke-width="1.2"/>
+
+                                    <!-- الزخرفة الهندسية الإسلامية على الجانب الأيسر للحلقة الذهبية -->
+                                    <g clip-path="url(#p24LeftPatternClip)" fill="none" stroke="#8c6924" stroke-width="1.5" opacity="0.82">
+                                        <path d="M104,16 Q88,28 74,36 Q60,44 50,58 Q36,74 30,94 Q24,114 30,136 Q38,158 54,174 Q74,192 104,204"/>
+                                        <path d="M84,22 Q70,42 54,54 Q38,68 28,90 Q20,112 28,136 Q40,164 62,182 Q82,196 102,202"/>
+                                        <circle cx="76" cy="36" r="8"/><circle cx="52" cy="58" r="8.5"/>
+                                        <circle cx="34" cy="88" r="8.5"/><circle cx="30" cy="122" r="8.5"/>
+                                        <circle cx="42" cy="154" r="8.5"/><circle cx="64" cy="180" r="8"/>
+                                        <circle cx="92" cy="196" r="7"/>
+                                        <g fill="#a37d32" stroke="none">
+                                            <circle cx="76" cy="36" r="2.2"/><circle cx="52" cy="58" r="2.2"/>
+                                            <circle cx="34" cy="88" r="2.2"/><circle cx="30" cy="122" r="2.2"/>
+                                            <circle cx="42" cy="154" r="2.2"/><circle cx="64" cy="180" r="2.2"/>
+                                        </g>
+                                    </g>
+
+                                    <!-- سنتا السك (1438 في الأعلى و 2016 في الأسفل) -->
+                                    <text x="112" y="34" text-anchor="middle" fill="#6b4e16" font-family="Inter, sans-serif" font-weight="800" font-size="13.5" letter-spacing="1">1438</text>
+                                    <text x="112" y="196" text-anchor="middle" fill="#6b4e16" font-family="Inter, sans-serif" font-weight="800" font-size="13.5" letter-spacing="1">2016</text>
+
+                                    <!-- عبارة المملكة العربية السعودية المقوّسة على الجانب الأيمن للحلقة الذهبية -->
+                                    <text fill="#6b4e16" font-family="Cairo, sans-serif" font-weight="800" font-size="13.5">
+                                        <textPath href="#p24KsaArc" startOffset="50%" text-anchor="middle">المملكة العربية السعودية</textPath>
+                                    </text>
+
+                                    <!-- القلب الفضي الداخلي للعملة المعدنية -->
+                                    <circle cx="110" cy="110" r="68" fill="url(#p24SilverCore)" stroke="#7c8794" stroke-width="2.2"/>
+                                    <circle cx="110" cy="110" r="65.5" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.7"/>
+
+                                    <!-- عبارة ريال واحد في أعلى القلب الفضي -->
+                                    <text x="110" y="72" text-anchor="middle" fill="#475569" font-family="Cairo, sans-serif" font-weight="900" font-size="19">ريال واحد</text>
+
+                                    <!-- الرقم 1 البارز ثلاثي الأبعاد في المنتصف -->
+                                    <g transform="translate(110, 134)">
+                                        <text x="1.2" y="1.4" text-anchor="middle" fill="#64748b" font-family="Georgia, serif" font-weight="700" font-size="70">1</text>
+                                        <text x="0" y="0" text-anchor="middle" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" font-family="Georgia, serif" font-weight="700" font-size="70">1</text>
+                                    </g>
+
+                                    <!-- ONE RIYAL و KINGDOM OF SAUDI ARABIA في أسفل القلب الفضي -->
+                                    <text x="110" y="153" text-anchor="middle" fill="#334155" font-family="Inter, sans-serif" font-weight="800" font-size="13" letter-spacing="0.6">ONE RIYAL</text>
+                                    <text x="110" y="164" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-weight="700" font-size="6.4" letter-spacing="0.3">KINGDOM OF SAUDI ARABIA</text>
+
+                                    <!-- لمعة بريق معدنية ناعمة -->
+                                    <path d="M46,48 Q78,22 126,20" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" opacity="0.52"/>
+                                </svg>
+                            </div>
+                            <div class="w-full flex items-center justify-center">
+                                <span id="ex1-pic-badge-coin" class="inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-slate-100 text-slate-500 text-xs font-extrabold en-text">?</span>
+                            </div>
+                        </div>
+
+                        <!-- صورة 2: boy (الولد المبتسم الملوّح بيده والحقيبة الزرقاء مطابق تماماً للصورة المرفقة) -->
+                        <div id="ex1-pic-boy" onclick="handleEx1PictureClick('boy', this)" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-emerald-50/40 rounded-[1.6rem] border-2 border-slate-200 hover:border-amber-400 p-3.5 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                            <div class="w-full h-40 sm:h-44 flex items-center justify-center">
+                                <!-- SVG: Cute Waving Schoolboy with Backpack & Red Sneakers -->
+                                <svg viewBox="0 0 210 280" preserveAspectRatio="xMidYMid meet" class="w-36 h-40 sm:w-40 sm:h-44 animate-float-delayed group-hover:scale-105 transition-transform drop-shadow-sm">
+                                    <defs>
+                                        <linearGradient id="p24BoyHair" x1="20%" y1="0%" x2="80%" y2="100%">
+                                            <stop offset="0%" stop-color="#6b3416"/>
+                                            <stop offset="55%" stop-color="#4e230d"/>
+                                            <stop offset="100%" stop-color="#331507"/>
+                                        </linearGradient>
+                                        <radialGradient id="p24BoySkin" cx="45%" cy="40%" r="65%">
+                                            <stop offset="0%" stop-color="#ffe7d1"/>
+                                            <stop offset="72%" stop-color="#fed2ae"/>
+                                            <stop offset="100%" stop-color="#f2b58b"/>
+                                        </radialGradient>
+                                        <linearGradient id="p24BoyShirt" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#9ad843"/>
+                                            <stop offset="100%" stop-color="#76b82a"/>
+                                        </linearGradient>
+                                        <linearGradient id="p24BoyPack" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#7484eb"/>
+                                            <stop offset="100%" stop-color="#4c5cc4"/>
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- الحقيبة المدرسية الزرقاء خلف الظهر -->
+                                    <path d="M74,126 L146,124 C156,126 160,142 158,158 L164,186 C160,192 146,194 136,192 L66,186 C60,180 62,166 68,154 Z" fill="url(#p24BoyPack)" stroke="#2b3375" stroke-width="2.6" stroke-linejoin="round"/>
+
+                                    <!-- الحذاءان الرياضيان الأحمران بنعلهما الأبيض -->
+                                    <g stroke="#451a03" stroke-width="2.4" stroke-linejoin="round">
+                                        <!-- الحذاء الأيسر -->
+                                        <path d="M76,246 L108,248 L108,266 C94,274 64,274 56,264 C54,256 62,248 76,246 Z" fill="#ef1f1f"/>
+                                        <path d="M56,262 C68,270 92,270 108,262 L108,268 C92,276 66,276 56,266 Z" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+                                        <path d="M98,252 L108,250 L108,264 L96,264 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.6"/>
+                                        <path d="M68,250 Q76,254 80,258 M76,248 Q84,252 88,256" fill="none" stroke="#991b1b" stroke-width="1.8" stroke-linecap="round"/>
+
+                                        <!-- الحذاء الأيمن -->
+                                        <path d="M138,246 L108,248 L108,266 C122,274 152,274 160,264 C162,256 154,248 138,246 Z" fill="#ef1f1f"/>
+                                        <path d="M160,262 C148,270 124,270 108,262 L108,268 C124,276 150,276 160,266 Z" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+                                        <path d="M118,252 L108,250 L108,264 L120,264 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.6"/>
+                                        <path d="M146,250 Q138,254 134,258 M138,248 Q130,252 126,256" fill="none" stroke="#991b1b" stroke-width="1.8" stroke-linecap="round"/>
+                                    </g>
+
+                                    <!-- بنطال الجينز الأزرق مع الثنيتين الرماديتين في الأسفل -->
+                                    <g stroke="#1e3a5f" stroke-width="2.6" stroke-linejoin="round">
+                                        <path d="M68,192 L148,192 L142,246 L110,246 L108,214 L106,246 L78,246 Z" fill="#0277bd"/>
+                                        <!-- جيبا البنطال وسحابه -->
+                                        <path d="M70,204 Q80,204 82,194 M146,204 Q136,204 134,194 M104,194 L104,208" fill="none" stroke="#0c4a6e" stroke-width="2" stroke-linecap="round"/>
+                                        <!-- ثنيتا أسفل البنطال -->
+                                        <rect x="74" y="238" width="34" height="12" rx="4" fill="#94a3b8" stroke="#334155" stroke-width="2.2"/>
+                                        <rect x="108" y="238" width="36" height="12" rx="4" fill="#94a3b8" stroke="#334155" stroke-width="2.2"/>
+                                    </g>
+
+                                    <!-- الذراع اليمنى (يسار الصورة) المرفوعة بالتلويح بخمسة أصابع -->
+                                    <g>
+                                        <path d="M68,144 L54,166 C48,172 40,168 34,154 L22,132" fill="none" stroke="#fed2ae" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M68,144 L54,166 C48,172 40,168 34,154 L22,132" fill="none" stroke="#b45c34" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <!-- الكف الملوّحة بأصابعها الخمسة -->
+                                        <path d="M18,136 L7,120 C5,116 9,113 13,118 L20,126 L12,110 C10,106 15,104 18,109 L24,122 L20,106 C19,102 25,101 26,107 L30,122 L29,110 C29,106 34,107 34,112 L34,126 L38,118 C40,114 44,117 41,124 L36,136 C32,140 22,140 18,136 Z" fill="url(#p24BoySkin)" stroke="#b45c34" stroke-width="2" stroke-linejoin="round"/>
+                                    </g>
+
+                                    <!-- القميص الأخضر بحوافه الصفراء وحمالتا الحقيبة الزرقاوان -->
+                                    <g stroke="#426917" stroke-width="2.4" stroke-linejoin="round">
+                                        <!-- الكم الأيسر والأيمن -->
+                                        <path d="M74,132 L54,142 L64,158 L78,150 Z" fill="url(#p24BoyShirt)"/>
+                                        <path d="M54,142 L64,158 L69,155 L59,139 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1.6"/>
+
+                                        <path d="M138,132 L156,148 L142,162 L130,148 Z" fill="url(#p24BoyShirt)"/>
+                                        <path d="M156,148 L142,162 L138,158 L152,144 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1.6"/>
+
+                                        <!-- جسم القميص الأخضر -->
+                                        <path d="M74,130 C92,138 122,138 140,130 L150,192 C126,204 90,204 66,192 Z" fill="url(#p24BoyShirt)"/>
+                                        <path d="M84,166 Q104,186 132,186" fill="none" stroke="#4d7c0f" stroke-width="2" stroke-linecap="round"/>
+                                        <!-- الياقة الصفراء -->
+                                        <path d="M92,128 Q107,140 122,128 L120,136 Q107,146 94,136 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1.8"/>
+                                    </g>
+
+                                    <!-- حمالتا الحقيبة الزرقاوان على الكتفين -->
+                                    <path d="M80,128 C72,142 66,160 68,176 L80,174 C80,158 84,142 92,130 Z" fill="url(#p24BoyPack)" stroke="#2b3375" stroke-width="2.2" stroke-linejoin="round"/>
+                                    <path d="M126,128 C134,142 138,158 136,174 L122,174 C124,158 120,142 114,130 Z" fill="url(#p24BoyPack)" stroke="#2b3375" stroke-width="2.2" stroke-linejoin="round"/>
+
+                                    <!-- الذراع اليسرى (يمين الصورة) ممسكة بحمالة الحقيبة -->
+                                    <g>
+                                        <path d="M148,158 C154,172 152,182 142,178 L126,162" fill="none" stroke="#fed2ae" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M148,158 C154,172 152,182 142,178 L126,162" fill="none" stroke="#b45c34" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M114,154 C118,148 128,148 134,154 L132,166 C124,170 114,166 112,160 Z" fill="url(#p24BoySkin)" stroke="#b45c34" stroke-width="2" stroke-linejoin="round"/>
+                                        <path d="M115,158 L122,158 M116,162 L123,162" stroke="#b45c34" stroke-width="1.6" stroke-linecap="round"/>
+                                    </g>
+
+                                    <!-- الرأس الكرتوني الكبير والشعر البني الكثيف والابتسامة والعيون اللامعة -->
+                                    <g>
+                                        <!-- الأذنان -->
+                                        <circle cx="48" cy="88" r="11" fill="url(#p24BoySkin)" stroke="#b45c34" stroke-width="2.2"/>
+                                        <ellipse cx="166" cy="96" rx="11" ry="12" transform="rotate(14 166 96)" fill="url(#p24BoySkin)" stroke="#b45c34" stroke-width="2.2"/>
+                                        <!-- الوجه المستدير اللطيف -->
+                                        <path d="M48,74 C48,38 78,24 114,26 C148,28 168,52 164,90 C160,118 136,132 104,130 C70,128 48,110 48,74 Z" fill="url(#p24BoySkin)" stroke="#b45c34" stroke-width="2.4" stroke-linejoin="round"/>
+                                        <!-- الخدود الوردية والنمش اللطيف -->
+                                        <ellipse cx="64" cy="100" rx="13" ry="7.5" fill="#fb7185" opacity="0.34"/>
+                                        <ellipse cx="132" cy="104" rx="13" ry="7.5" fill="#fb7185" opacity="0.34"/>
+                                        <g fill="#b45c34" opacity="0.72">
+                                            <circle cx="58" cy="98" r="1.4"/><circle cx="64" cy="96" r="1.4"/><circle cx="68" cy="100" r="1.4"/><circle cx="62" cy="102" r="1.2"/>
+                                            <circle cx="126" cy="102" r="1.4"/><circle cx="132" cy="100" r="1.4"/><circle cx="137" cy="103" r="1.4"/><circle cx="130" cy="106" r="1.2"/>
+                                        </g>
+                                        <!-- الحاجبان -->
+                                        <path d="M56,66 Q66,58 78,64 M114,68 Q128,62 142,72" fill="none" stroke="#4e230d" stroke-width="2.8" stroke-linecap="round"/>
+                                        <!-- العين اليسرى الكبيرة البراقة -->
+                                        <ellipse cx="68" cy="84" rx="12" ry="14" transform="rotate(-10 68 84)" fill="#ffffff" stroke="#331507" stroke-width="2.2"/>
+                                        <ellipse cx="70" cy="85" rx="7.6" ry="9" fill="#4e230d"/>
+                                        <circle cx="70.5" cy="85.5" r="4.5" fill="#111827"/>
+                                        <circle cx="67.5" cy="81.5" r="2.8" fill="#ffffff"/>
+                                        <circle cx="73" cy="88" r="1.3" fill="#ffffff"/>
+                                        <!-- العين اليمنى الكبيرة البراقة -->
+                                        <ellipse cx="126" cy="88" rx="13" ry="14" transform="rotate(8 126 88)" fill="#ffffff" stroke="#331507" stroke-width="2.2"/>
+                                        <ellipse cx="124" cy="89" rx="7.8" ry="9" fill="#4e230d"/>
+                                        <circle cx="123.5" cy="89.5" r="4.5" fill="#111827"/>
+                                        <circle cx="121" cy="85.5" r="2.8" fill="#ffffff"/>
+                                        <circle cx="126.5" cy="92" r="1.3" fill="#ffffff"/>
+                                        <!-- الأنف الصغير والابتسامة الضاحكة العريضة -->
+                                        <path d="M88,94 C83,96 84,104 92,104 C98,104 99,98 95,94" fill="none" stroke="#b45c34" stroke-width="2.2" stroke-linecap="round"/>
+                                        <path d="M74,108 Q96,115 114,108 C110,124 84,126 74,108 Z" fill="#5c131d" stroke="#331507" stroke-width="2" stroke-linejoin="round"/>
+                                        <path d="M78,109 Q96,114 110,109 L107,114 Q95,117 81,114 Z" fill="#ffffff"/>
+                                        <path d="M84,119 Q94,114 104,119 C100,123 89,124 84,119 Z" fill="#fb7185"/>
+
+                                        <!-- الشعر البني الكثيف المصفف بخصلات أمامية -->
+                                        <path d="M50,82 C44,64 42,46 46,38 L38,38 C46,24 66,8 106,6 C126,5 140,8 148,14 L152,2 C164,12 178,24 182,42 C192,38 202,42 204,52 C198,50 194,52 192,56 C206,64 206,88 188,104 L182,98 C176,108 166,108 158,98 C158,86 154,70 144,62 C136,64 128,64 122,64 C128,54 132,46 132,42 C116,48 94,50 78,60 C80,50 82,42 84,38 C68,46 58,60 50,82 Z" fill="url(#p24BoyHair)" stroke="#2b1206" stroke-width="2.4" stroke-linejoin="round"/>
+                                        <path d="M68,26 C88,18 118,16 146,24" fill="none" stroke="#8c4c26" stroke-width="3.2" stroke-linecap="round" opacity="0.55"/>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div class="w-full flex items-center justify-center">
+                                <span id="ex1-pic-badge-boy" class="inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-slate-100 text-slate-500 text-xs font-extrabold en-text">?</span>
+                            </div>
+                        </div>
+
+                        <!-- صورة 3: point (الرجل المبتسم بالبدلة وربطة العنق الحمراء يشير بيديه مطابق تماماً للصورة المرفقة) -->
+                        <div id="ex1-pic-point" onclick="handleEx1PictureClick('point', this)" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-sky-50/45 rounded-[1.6rem] border-2 border-slate-200 hover:border-amber-400 p-3.5 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                            <div class="w-full h-40 sm:h-44 flex items-center justify-center">
+                                <!-- SVG: Friendly Bearded Man in Dark Suit Pointing Left with Both Hands -->
+                                <svg viewBox="12 0 294 235" preserveAspectRatio="xMidYMid meet" class="w-full h-full max-w-[230px] animate-float group-hover:scale-105 transition-transform drop-shadow-sm">
+                                    <defs>
+                                        <linearGradient id="p24SuitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#363638"/>
+                                            <stop offset="100%" stop-color="#222224"/>
+                                        </linearGradient>
+                                        <linearGradient id="p24PointSkin" x1="20%" y1="0%" x2="80%" y2="100%">
+                                            <stop offset="0%" stop-color="#ffbfa0"/>
+                                            <stop offset="100%" stop-color="#f5a382"/>
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- البنطال الداكن بالأسفل -->
+                                    <path d="M124,186 L192,186 L196,235 L166,235 L162,210 L154,210 L152,235 L126,235 Z" fill="#2e2e30"/>
+                                    <rect x="124" y="184" width="68" height="8" fill="#1f1f21"/>
+
+                                    <!-- الذراع اليمنى (يسار الصورة) الممدودة للأعلى واليسار تشير بالسبابة -->
+                                    <g>
+                                        <path d="M126,96 L96,136 L52,102" fill="none" stroke="url(#p24SuitGrad)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <!-- سوار القميص الأبيض -->
+                                        <polygon points="48,108 60,94 54,89 42,103" fill="#e2e8f0"/>
+                                        <!-- اليد اليمنى المشيرة بالسبابة للأعلى واليسار -->
+                                        <g>
+                                            <path d="M46,102 C36,102 26,94 26,84 L32,78 L18,64 C16,61 19,58 22,61 L40,74 C46,74 52,82 52,92 Z" fill="url(#p24PointSkin)"/>
+                                            <path d="M29,82 C25,85 27,90 32,89 M33,88 C29,91 31,96 36,95" fill="none" stroke="#d98362" stroke-width="1.6" stroke-linecap="round"/>
+                                            <circle cx="44" cy="82" r="4" fill="#f5a382"/>
+                                        </g>
+                                    </g>
+
+                                    <!-- الجذع بالبدلة السوداء الأنيقة والقميص الأبيض وربطة العنق الحمراء -->
+                                    <g>
+                                        <path d="M124,84 C144,78 176,78 196,86 C210,94 218,120 216,144 C214,154 206,158 198,156 L198,184 C198,190 186,192 160,192 C134,192 120,190 120,184 L120,96 Z" fill="url(#p24SuitGrad)"/>
+                                        <!-- القميص الأبيض المثلثي وربطة العنق الحمراء -->
+                                        <polygon points="142,80 176,80 154,132" fill="#edf2f7"/>
+                                        <polygon points="144,76 158,88 142,96" fill="#ffffff"/>
+                                        <polygon points="174,76 160,88 176,96" fill="#ffffff"/>
+                                        <!-- ربطة العنق الحمراء -->
+                                        <polygon points="154,88 162,88 160,96 156,96" fill="#dc2626"/>
+                                        <polygon points="156,96 160,96 163,124 155,134 151,124" fill="#ef4444"/>
+                                        <!-- ياقة البدلة (Lapels) -->
+                                        <polygon points="142,80 132,86 148,136 155,134" fill="#45454a"/>
+                                        <polygon points="176,80 188,86 162,136 155,134" fill="#45454a"/>
+                                        <!-- الذراع اليسرى (يمين الصورة) المثنية عبر الصدر تشير أيضاً نحو اليسار -->
+                                        <path d="M194,96 C214,116 218,144 206,150 C194,156 174,136 148,112" fill="none" stroke="#2c2c2e" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M194,148 L154,118" fill="none" stroke="#1c1c1e" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+                                        <!-- سوار القميص الأبيض لليد اليسرى -->
+                                        <polygon points="145,116 156,102 162,107 151,121" fill="#edf2f7"/>
+                                        <!-- اليد اليسرى المشيرة بالسبابة للأعلى واليسار -->
+                                        <g>
+                                            <path d="M148,114 C138,114 128,108 124,100 L128,92 L112,80 C109,77 112,73 116,76 L136,86 C144,88 152,96 154,106 Z" fill="url(#p24PointSkin)"/>
+                                            <path d="M126,95 C122,98 124,103 129,102 M130,101 C126,104 128,109 133,108" fill="none" stroke="#d98362" stroke-width="1.6" stroke-linecap="round"/>
+                                        </g>
+                                    </g>
+
+                                    <!-- الرقبة والرأس واللحية البنية والابتسامة الدافئة -->
+                                    <g>
+                                        <path d="M149,68 L171,68 L171,82 C164,87 156,87 149,82 Z" fill="#e89a7a"/>
+                                        <!-- الأذنان -->
+                                        <circle cx="139" cy="48" r="6.5" fill="url(#p24PointSkin)"/>
+                                        <circle cx="183" cy="48" r="6.5" fill="url(#p24PointSkin)"/>
+                                        <!-- الوجه -->
+                                        <rect x="140" y="20" width="42" height="58" rx="20" fill="url(#p24PointSkin)"/>
+                                        <!-- الشعر البني المصفف -->
+                                        <path d="M140,42 C138,24 146,12 164,10 C178,9 188,18 186,28 C184,30 183,38 181,44 C179,34 176,28 168,28 C158,28 148,26 144,34 Z" fill="#734115"/>
+                                        <!-- الحاجبان والعينان -->
+                                        <path d="M146,37 L156,34 M167,34 L177,37" stroke="#5c310e" stroke-width="3.6" stroke-linecap="round"/>
+                                        <circle cx="152" cy="45" r="4.5" fill="#ffffff"/>
+                                        <circle cx="152" cy="45" r="2.7" fill="#1e1b18"/>
+                                        <circle cx="151" cy="43.8" r="1" fill="#ffffff"/>
+                                        <circle cx="171" cy="45" r="4.5" fill="#ffffff"/>
+                                        <circle cx="171" cy="45" r="2.7" fill="#1e1b18"/>
+                                        <circle cx="170" cy="43.8" r="1" fill="#ffffff"/>
+                                        <!-- اللحية البنية الكثيفة والابتسامة السعيدة -->
+                                        <path d="M140,48 C142,56 146,58 152,55 C158,52 164,52 170,55 C176,58 180,56 182,48 C185,62 182,76 161,80 C140,76 137,62 140,48 Z" fill="#6b3910"/>
+                                        <path d="M151,59 Q161,62 171,59 C169,68 153,68 151,59 Z" fill="#b91c1c"/>
+                                        <path d="M153,60 Q161,62 169,60 L167,63 Q161,64 155,63 Z" fill="#ffffff"/>
+                                        <path d="M156,65 Q161,63 166,65 C163,67 159,67 156,65 Z" fill="#fb7185"/>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div class="w-full flex items-center justify-center">
+                                <span id="ex1-pic-badge-point" class="inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-slate-100 text-slate-500 text-xs font-extrabold en-text">?</span>
+                            </div>
+                        </div>
+
+                        <!-- صورة 4: toy (روبوت لعبة سماوي كرتوني بقلبه الأحمر مطابق تماماً للصورة المرفقة) -->
+                        <div id="ex1-pic-toy" onclick="handleEx1PictureClick('toy', this)" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-amber-50/40 rounded-[1.6rem] border-2 border-slate-200 hover:border-amber-400 p-3.5 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                            <div class="w-full h-40 sm:h-44 flex items-center justify-center">
+                                <!-- SVG: Hand-Drawn Sky-Blue Toy Robot with Heart -->
+                                <svg viewBox="0 0 220 220" preserveAspectRatio="xMidYMid meet" class="w-36 h-36 sm:w-40 sm:h-40 animate-float-delayed group-hover:scale-105 transition-transform drop-shadow-sm">
+                                    <!-- الهوائي العلوي الأصفر برأسه الأحمر وقاعدته الحمراء -->
+                                    <g stroke="#18181b" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+                                        <line x1="115" y1="34" x2="122" y2="16" stroke="#facc15" stroke-width="6"/>
+                                        <line x1="115" y1="34" x2="122" y2="16" stroke="#18181b" stroke-width="2.2"/>
+                                        <circle cx="123" cy="14" r="7.5" fill="#fb5d5d"/>
+                                        <path d="M95,43 L100,32 L126,32 L131,43 Z" fill="#fb5d5d"/>
+                                    </g>
+
+                                    <!-- الأذنان الحمراوان على جانبي الرأس -->
+                                    <path d="M74,60 C62,60 62,84 74,84 Z" fill="#fb5d5d" stroke="#18181b" stroke-width="3.2" stroke-linejoin="round"/>
+                                    <path d="M148,60 C160,60 160,84 148,84 Z" fill="#fb5d5d" stroke="#18181b" stroke-width="3.2" stroke-linejoin="round"/>
+
+                                    <!-- الرأس المربع السماوي المبهج -->
+                                    <polygon points="72,44 150,46 146,102 74,102" fill="#4cc9f0" stroke="#18181b" stroke-width="3.4" stroke-linejoin="round"/>
+                                    <!-- العينان الدائريتان والحاجبان -->
+                                    <g stroke="#18181b" stroke-width="3" stroke-linecap="round">
+                                        <path d="M96,52 Q99,51 102,53 M122,53 Q125,51 128,50" fill="none" stroke-width="2.4"/>
+                                        <circle cx="94" cy="67" r="10.5" fill="#ffffff"/>
+                                        <circle cx="94.5" cy="67.5" r="5" fill="#18181b"/>
+                                        <circle cx="92.5" cy="65.5" r="1.8" fill="#ffffff" stroke="none"/>
+
+                                        <circle cx="128" cy="67" r="10.5" fill="#ffffff"/>
+                                        <circle cx="128.5" cy="67.5" r="5" fill="#18181b"/>
+                                        <circle cx="126.5" cy="65.5" r="1.8" fill="#ffffff" stroke="none"/>
+                                    </g>
+                                    <!-- الأنف المثلث الأصفر الصغير -->
+                                    <polygon points="111,70 105,79 117,79" fill="#fde047" stroke="#18181b" stroke-width="2.6" stroke-linejoin="round"/>
+                                    <!-- الفم المستطيل الأبيض المقسّم -->
+                                    <rect x="89" y="83" width="44" height="13" rx="2" fill="#ffffff" stroke="#18181b" stroke-width="2.8"/>
+                                    <g stroke="#18181b" stroke-width="2.2">
+                                        <line x1="98" y1="83" x2="98" y2="96"/>
+                                        <line x1="107" y1="83" x2="107" y2="96"/>
+                                        <line x1="116" y1="83" x2="116" y2="96"/>
+                                        <line x1="125" y1="83" x2="125" y2="96"/>
+                                    </g>
+
+                                    <!-- الرقبة السماوية -->
+                                    <rect x="76" y="102" width="68" height="7" fill="#38bdf8" stroke="#18181b" stroke-width="2.8"/>
+
+                                    <!-- الذراعان المعدنيتان الرماديتان المقوّستان ومفصلا الكتف الأحمران واليدان السماويتان -->
+                                    <g stroke="#18181b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+                                        <!-- الذراع اليسرى -->
+                                        <path d="M68,120 C52,124 44,138 38,158 L48,162 C54,146 60,136 70,132 Z" fill="#9ca3af"/>
+                                        <path d="M58,124 L62,134 M50,132 L56,141 M44,143 L52,148 M41,152 L49,156" stroke="#18181b" stroke-width="2"/>
+                                        <path d="M72,114 L65,118 L66,138 L72,140 Z" fill="#fb5d5d"/>
+                                        <!-- اليد اليسرى الكلابية السماوية -->
+                                        <path d="M36,154 C24,154 18,168 24,178 C28,184 36,184 39,179 L34,174 C31,175 29,171 31,167 C34,163 39,165 40,170 L38,175 L44,178 C51,170 48,156 36,154 Z" fill="#4cc9f0"/>
+
+                                        <!-- الذراع اليمنى -->
+                                        <path d="M150,120 C166,124 174,138 180,158 L170,162 C164,146 158,136 148,132 Z" fill="#9ca3af"/>
+                                        <path d="M160,124 L156,134 M168,132 L162,141 M174,143 L166,148 M177,152 L169,156" stroke="#18181b" stroke-width="2"/>
+                                        <path d="M146,114 L153,118 L152,138 L146,140 Z" fill="#fb5d5d"/>
+                                        <!-- اليد اليمنى الكلابية السماوية -->
+                                        <path d="M182,154 C194,154 200,168 194,178 C190,184 182,184 179,179 L184,174 C187,175 189,171 187,167 C184,163 179,165 178,170 L180,175 L174,178 C167,170 170,156 182,154 Z" fill="#4cc9f0"/>
+                                    </g>
+
+                                    <!-- الجسم السماوي ولوحة الصدر الصفراء بالزرين الأبيضين والقلب الأحمر -->
+                                    <g stroke="#18181b" stroke-width="3.2" stroke-linejoin="round">
+                                        <polygon points="72,109 146,110 146,174 70,174" fill="#4cc9f0"/>
+                                        <rect x="78" y="119" width="60" height="44" rx="3" fill="#fef035"/>
+                                        <!-- الزران الأبيضين على يسار الصدر -->
+                                        <circle cx="91" cy="131" r="6" fill="#ffffff"/>
+                                        <circle cx="91" cy="150" r="6" fill="#ffffff"/>
+                                        <!-- القلب الأحمر اللطيف على يمين الصدر -->
+                                        <path d="M123,149 C123,149 111,141 111,132 C111,126 118,124 123,129 C128,124 135,126 135,132 C135,141 123,149 123,149 Z" fill="#fb5d5d"/>
+                                    </g>
+
+                                    <!-- الساقان الرماديتان والقدمان السماويتان -->
+                                    <g stroke="#18181b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+                                        <!-- الساق اليسرى -->
+                                        <polygon points="84,174 96,174 93,196 84,196" fill="#9ca3af"/>
+                                        <line x1="85" y1="181" x2="94" y2="181" stroke-width="2"/>
+                                        <line x1="85" y1="188" x2="93" y2="188" stroke-width="2"/>
+                                        <!-- الساق اليمنى -->
+                                        <polygon points="122,174 134,174 136,196 125,196" fill="#9ca3af"/>
+                                        <line x1="123" y1="181" x2="134" y2="181" stroke-width="2"/>
+                                        <line x1="124" y1="188" x2="135" y2="188" stroke-width="2"/>
+                                        <!-- القدمان السماويتان -->
+                                        <polygon points="75,196 96,196 98,211 64,211" fill="#4cc9f0"/>
+                                        <polygon points="120,196 141,196 152,211 118,211" fill="#4cc9f0"/>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div class="w-full flex items-center justify-center">
+                                <span id="ex1-pic-badge-toy" class="inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-slate-100 text-slate-500 text-xs font-extrabold en-text">?</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- صف الكلمات الأربع في الأسفل (toy, coin, boy, point) بنفس ترتيب الكتاب -->
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                        <button type="button" id="ex1-word-toy" onclick="selectEx1Word('toy')" class="ex1-word-btn tactile-btn bg-white hover:bg-amber-50 border-2 border-slate-200 hover:border-amber-400 rounded-2xl py-3.5 px-4 text-center shadow-[0_3px_0_#e2e8f0]">
+                            <span class="en-text text-2xl sm:text-3xl font-black text-slate-900">t<span class="text-lime-600">oy</span></span>
+                            <span id="ex1-word-label-toy" dir="rtl" class="block text-xs font-bold text-slate-500 mt-0.5">لعبة</span>
+                        </button>
+                        <button type="button" id="ex1-word-coin" onclick="selectEx1Word('coin')" class="ex1-word-btn tactile-btn bg-white hover:bg-amber-50 border-2 border-slate-200 hover:border-amber-400 rounded-2xl py-3.5 px-4 text-center shadow-[0_3px_0_#e2e8f0]">
+                            <span class="en-text text-2xl sm:text-3xl font-black text-slate-900">c<span class="text-rose-600">oi</span>n</span>
+                            <span id="ex1-word-label-coin" dir="rtl" class="block text-xs font-bold text-slate-500 mt-0.5">عملة معدنية</span>
+                        </button>
+                        <button type="button" id="ex1-word-boy" onclick="selectEx1Word('boy')" class="ex1-word-btn tactile-btn bg-white hover:bg-amber-50 border-2 border-slate-200 hover:border-amber-400 rounded-2xl py-3.5 px-4 text-center shadow-[0_3px_0_#e2e8f0]">
+                            <span class="en-text text-2xl sm:text-3xl font-black text-slate-900">b<span class="text-lime-600">oy</span></span>
+                            <span id="ex1-word-label-boy" dir="rtl" class="block text-xs font-bold text-slate-500 mt-0.5">ولد</span>
+                        </button>
+                        <button type="button" id="ex1-word-point" onclick="selectEx1Word('point')" class="ex1-word-btn tactile-btn bg-white hover:bg-amber-50 border-2 border-slate-200 hover:border-amber-400 rounded-2xl py-3.5 px-4 text-center shadow-[0_3px_0_#e2e8f0]">
+                            <span class="en-text text-2xl sm:text-3xl font-black text-slate-900">p<span class="text-rose-600">oi</span>nt</span>
+                            <span id="ex1-word-label-point" dir="rtl" class="block text-xs font-bold text-slate-500 mt-0.5">يشير</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الثاني (تمرين 2): Listen, say, and match. (ere / air / ear) — CD1 35 -->
+        <!-- ========================================== -->
+        <section class="storybook-card rounded-[2rem] border-2 border-sky-200/90 overflow-hidden">
+            <!-- رأس التمرين الثاني -->
+            <div dir="ltr" class="bg-gradient-to-r from-sky-600 via-blue-600 to-indigo-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3 clickable-phrase" onclick="speakText('2. Listen, say, and match.')">
+                    <span class="bg-white text-blue-700 w-10 h-10 rounded-2xl flex items-center justify-center font-black text-xl shadow-md shrink-0 en-text">2</span>
+                    <div>
+                        <h3 class="en-text text-lg sm:text-2xl font-extrabold leading-snug">Listen, say, and match.</h3>
+                        <span class="text-xs text-sky-100 font-bold flex items-center gap-1.5 mt-0.5">
+                            <span class="bg-white/20 px-2 py-0.5 rounded-md en-text">CD1 35</span>
+                            <span dir="rtl">• أصوات (<span class="en-text">ere / air / ear</span>) وتوصيل كل كلمة بصورتها</span>
+                        </span>
+                    </div>
+                </div>
+                <button type="button" dir="rtl" onclick="playAllEx2Words()" class="tactile-btn ml-auto bg-amber-300 hover:bg-amber-200 text-blue-950 px-4 py-2 rounded-full text-xs sm:text-sm font-black flex items-center gap-2 shadow-[0_3px_0_#1e3a8a]">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <span>استمع للكلمات (3)</span>
+                </button>
+            </div>
+
+            <!-- شريط أدوات التوصيل للتمرين 2 -->
+            <div class="bg-sky-50/85 border-b border-sky-100 px-5 py-3 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm font-bold text-sky-950">
+                <div class="flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                        <i class="fa-solid fa-bezier-curve"></i>
+                    </span>
+                    <span>وصّل كل كلمة بالصورة المناسبة لها (جميعها تُنطق بصوت <span class="en-text text-pink-600 font-black">/eə/</span> المتشابه!):</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <span class="bg-white border-2 border-sky-200 px-3 py-1 rounded-xl text-xs font-extrabold">
+                        التوصيل: <span id="ex2-match-count" class="en-text text-blue-600 font-black">0 / 3</span>
+                    </span>
+                    <button type="button" onclick="solveAllEx2()" class="tactile-btn bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1.5 rounded-xl text-xs font-extrabold flex items-center gap-1 shadow-[0_3px_0_#047857]">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>وصّل الكل</span>
+                    </button>
+                    <button type="button" onclick="resetEx2()" class="tactile-btn bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 px-3 py-1.5 rounded-xl text-xs font-extrabold flex items-center gap-1 shadow-[0_2px_0_#cbd5e1]">
+                        <i class="fa-solid fa-rotate-right"></i>
+                        <span>إعادة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- لوحة التوصيل التفاعلية للتمرين 2 -->
+            <div id="ex2-match-board" dir="ltr" class="relative p-5 sm:p-8 bg-gradient-to-b from-sky-50/35 to-white">
+                <svg id="ex2-lines-svg" class="absolute inset-0 w-full h-full pointer-events-none z-10 overflow-visible"></svg>
+
+                <div class="relative z-20 max-w-4xl mx-auto space-y-12 sm:space-y-16">
+                    <!-- صف الصور الثلاث في الأعلى (bear, WHERE?, hair) -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+
+                        <!-- صورة 1: bear (دب بني) -->
+                        <div id="ex2-pic-bear" onclick="handleEx2PictureClick('bear', this)" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-amber-50/40 rounded-[1.6rem] border-2 border-slate-200 hover:border-amber-400 p-4 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                            <div class="w-full h-36 sm:h-40 flex items-center justify-center">
+                                <!-- SVG: Brown Bear Portrait -->
+                                <svg viewBox="0 0 190 180" class="w-36 h-36 animate-float group-hover:scale-105 transition-transform drop-shadow-sm">
+                                    <defs>
+                                        <radialGradient id="p24BearFur" cx="45%" cy="38%" r="65%">
+                                            <stop offset="0%" stop-color="#925634"/>
+                                            <stop offset="65%" stop-color="#6b3a1e"/>
+                                            <stop offset="100%" stop-color="#45220e"/>
+                                        </radialGradient>
+                                    </defs>
+                                    <!-- الأذنان الدائريتان -->
+                                    <circle cx="48" cy="46" r="21" fill="#6b3a1e" stroke="#2d1508" stroke-width="2.8"/>
+                                    <circle cx="48" cy="46" r="11" fill="#c08562"/>
+                                    <circle cx="142" cy="46" r="21" fill="#6b3a1e" stroke="#2d1508" stroke-width="2.8"/>
+                                    <circle cx="142" cy="46" r="11" fill="#c08562"/>
+                                    <!-- الرأس العريض الكثيف الفرو -->
+                                    <path d="M36,102 C32,58 60,34 95,34 C130,34 158,58 154,102 C152,138 128,162 95,162 C62,162 38,138 36,102 Z" fill="url(#p24BearFur)" stroke="#2d1508" stroke-width="3"/>
+                                    <!-- الخطم البني الفاتح والأنف والأسنان/الابتسامة -->
+                                    <ellipse cx="95" cy="118" rx="34" ry="27" fill="#c7956d" stroke="#2d1508" stroke-width="2.4"/>
+                                    <ellipse cx="95" cy="105" rx="14" ry="9.5" fill="#1e1b18"/>
+                                    <ellipse cx="91" cy="102" rx="4.5" ry="2.2" fill="#64748b"/>
+                                    <path d="M95,114 L95,124 M78,125 Q95,137 112,125" fill="none" stroke="#1e1b18" stroke-width="2.8" stroke-linecap="round"/>
+                                    <!-- العينان المعبرتان -->
+                                    <circle cx="71" cy="82" r="7" fill="#ffffff" stroke="#1e1b18" stroke-width="2"/>
+                                    <circle cx="72" cy="82" r="4" fill="#1e1b18"/>
+                                    <circle cx="70.5" cy="80" r="1.6" fill="#ffffff"/>
+                                    <circle cx="119" cy="82" r="7" fill="#ffffff" stroke="#1e1b18" stroke-width="2"/>
+                                    <circle cx="118" cy="82" r="4" fill="#1e1b18"/>
+                                    <circle cx="116.5" cy="80" r="1.6" fill="#ffffff"/>
+                                </svg>
+                            </div>
+                            <div class="w-full flex items-center justify-center">
+                                <span id="ex2-pic-badge-bear" class="inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-slate-100 text-slate-500 text-xs font-extrabold en-text">?</span>
+                            </div>
+                        </div>
+
+                        <!-- صورة 2: WHERE? (بطاقة WHERE? الزرقاء كما في كتاب الطالب) -->
+                        <div id="ex2-pic-where" onclick="handleEx2PictureClick('where', this)" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-blue-50/40 rounded-[1.6rem] border-2 border-slate-200 hover:border-amber-400 p-4 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                            <div class="w-full h-36 sm:h-40 flex items-center justify-center">
+                                <div class="w-full max-w-[210px] h-28 rounded-2xl bg-gradient-to-br from-blue-600 via-sky-600 to-indigo-700 border-4 border-sky-200 shadow-lg flex flex-col items-center justify-center gap-1 animate-float-delayed group-hover:scale-105 transition-transform">
+                                    <span class="en-text text-3xl sm:text-4xl font-black text-white tracking-wider drop-shadow-sm">WHERE?</span>
+                                    <span class="flex items-center gap-1 text-amber-300 text-xs font-bold">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        <i class="fa-solid fa-compass"></i>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="w-full flex items-center justify-center">
+                                <span id="ex2-pic-badge-where" class="inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-slate-100 text-slate-500 text-xs font-extrabold en-text">?</span>
+                            </div>
+                        </div>
+
+                        <!-- صورة 3: hair (رأس الفتى مع السهم الأخضر المقوّس الذي يشير إلى الشعر كما في الكتاب) -->
+                        <div id="ex2-pic-hair" onclick="handleEx2PictureClick('hair', this)" class="sentence-box clickable-phrase bg-gradient-to-b from-white to-lime-50/40 rounded-[1.6rem] border-2 border-slate-200 hover:border-amber-400 p-4 shadow-sm hover:shadow-lg flex flex-col items-center justify-between gap-2 group">
+                            <div class="w-full h-36 sm:h-40 flex items-center justify-center">
+                                <!-- SVG: Boy's Hair with Green Curved Arrow Pointing to It -->
+                                <svg viewBox="0 0 210 175" class="w-40 h-36 animate-float group-hover:scale-105 transition-transform drop-shadow-sm">
+                                    <!-- السهم الأخضر المقوس في الأعلى يشير للشعر -->
+                                    <path d="M184,78 C176,42 152,22 118,28" fill="none" stroke="#84cc16" stroke-width="7.5" stroke-linecap="round"/>
+                                    <polygon points="104,31 126,16 123,41" fill="#84cc16" stroke="#4d7c0f" stroke-width="1.6" stroke-linejoin="round"/>
+                                    <!-- الكتفان وياقة القميص الأبيض -->
+                                    <path d="M46,166 C56,144 74,136 96,136 C118,136 138,144 148,166 Z" fill="#ffffff" stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round"/>
+                                    <path d="M70,138 Q96,154 122,138" fill="none" stroke="#1e293b" stroke-width="2.4"/>
+                                    <!-- الرقبة والوجه الجانبي الخلفي والأذن -->
+                                    <rect x="82" y="114" width="28" height="28" rx="8" fill="#fde0c2" stroke="#1e293b" stroke-width="2.4"/>
+                                    <ellipse cx="94" cy="84" rx="34" ry="38" fill="#fde0c2" stroke="#1e293b" stroke-width="2.6"/>
+                                    <!-- الأذن اليسرى -->
+                                    <circle cx="62" cy="92" r="8" fill="#fde0c2" stroke="#1e293b" stroke-width="2.2"/>
+                                    <!-- الشعر الأسود الكثيف المرتب -->
+                                    <path d="M62,78 C58,48 76,34 102,38 C126,42 134,64 130,92 C126,112 114,124 98,124 C84,122 76,108 72,94 C70,84 66,80 62,78 Z" fill="#1e293b" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+                                    <!-- لمعة شعر ناعمة -->
+                                    <path d="M84,52 Q104,46 118,62" fill="none" stroke="#64748b" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+                                </svg>
+                            </div>
+                            <div class="w-full flex items-center justify-center">
+                                <span id="ex2-pic-badge-hair" class="inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-slate-100 text-slate-500 text-xs font-extrabold en-text">?</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- صف الكلمات الثلاث في الأسفل (where, hair, bear) بنفس ترتيب الكتاب -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
+                        <button type="button" id="ex2-word-where" onclick="selectEx2Word('where')" class="ex2-word-btn tactile-btn bg-white hover:bg-amber-50 border-2 border-slate-200 hover:border-amber-400 rounded-2xl py-3.5 px-4 text-center shadow-[0_3px_0_#e2e8f0]">
+                            <span class="en-text text-2xl sm:text-3xl font-black text-slate-900">wh<span class="text-pink-600">ere</span></span>
+                            <span id="ex2-word-label-where" dir="rtl" class="block text-xs font-bold text-slate-500 mt-0.5">أين</span>
+                        </button>
+                        <button type="button" id="ex2-word-hair" onclick="selectEx2Word('hair')" class="ex2-word-btn tactile-btn bg-white hover:bg-amber-50 border-2 border-slate-200 hover:border-amber-400 rounded-2xl py-3.5 px-4 text-center shadow-[0_3px_0_#e2e8f0]">
+                            <span class="en-text text-2xl sm:text-3xl font-black text-slate-900">h<span class="text-sky-600">air</span></span>
+                            <span id="ex2-word-label-hair" dir="rtl" class="block text-xs font-bold text-slate-500 mt-0.5">شعر</span>
+                        </button>
+                        <button type="button" id="ex2-word-bear" onclick="selectEx2Word('bear')" class="ex2-word-btn tactile-btn bg-white hover:bg-amber-50 border-2 border-slate-200 hover:border-amber-400 rounded-2xl py-3.5 px-4 text-center shadow-[0_3px_0_#e2e8f0]">
+                            <span class="en-text text-2xl sm:text-3xl font-black text-slate-900">b<span class="text-cyan-600">ear</span></span>
+                            <span id="ex2-word-label-bear" dir="rtl" class="block text-xs font-bold text-slate-500 mt-0.5">دب</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الثالث (تمرين 3): Write ere, ear, or air. -->
+        <!-- ========================================== -->
+        <section class="storybook-card rounded-[2rem] border-2 border-emerald-200/90 overflow-hidden">
+            <!-- رأس التمرين الثالث -->
+            <div dir="ltr" class="bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3 clickable-phrase" onclick="speakText('3. Write e r e, e a r, or a i r.')">
+                    <span class="bg-amber-300 text-teal-950 w-10 h-10 rounded-2xl flex items-center justify-center font-black text-xl shadow-md shrink-0 en-text">3</span>
+                    <div>
+                        <h3 class="en-text text-lg sm:text-2xl font-extrabold leading-snug">
+                            Write <span class="text-rose-200">ere</span>, <span class="text-amber-200">ear</span>, or <span class="text-sky-200">air</span>.
+                        </h3>
+                        <span dir="rtl" class="text-xs text-teal-100 font-bold block mt-0.5">اختر الحروف الثلاثة الصحيحة لإكمال كل كلمة في الجمل الأربع</span>
+                    </div>
+                </div>
+                <div dir="rtl" class="flex flex-wrap items-center gap-2 ml-auto">
+                    <span class="bg-white/20 px-3 py-1.5 rounded-full text-xs font-black">
+                        المكتمل: <span id="ex3-solved-count" class="en-text text-amber-300">0 / 4</span>
+                    </span>
+                    <button type="button" onclick="playAllEx3Sentences()" class="tactile-btn bg-amber-300 hover:bg-amber-200 text-teal-950 px-3.5 py-1.5 rounded-full text-xs font-black flex items-center gap-1.5 shadow-[0_3px_0_#0f766e]">
+                        <i class="fa-solid fa-volume-high"></i>
+                        <span>استمع للجمل</span>
+                    </button>
+                    <button type="button" onclick="solveAllEx3()" class="tactile-btn bg-white hover:bg-emerald-50 text-emerald-800 px-3 py-1.5 rounded-full text-xs font-black flex items-center gap-1 shadow-sm">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>أكمل الكل</span>
+                    </button>
+                    <button type="button" onclick="resetEx3()" class="tactile-btn bg-white/20 hover:bg-white/30 text-white px-3 py-1.5 rounded-full text-xs font-black flex items-center gap-1">
+                        <i class="fa-solid fa-rotate-right"></i>
+                        <span>إعادة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- الجمل الأربع مع رسومات كتاب الطالب (بدون إجابات تلقائية) -->
+            <div dir="ltr" class="p-5 sm:p-6 bg-gradient-to-b from-emerald-50/35 to-white grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                <!-- 1. I want to eat a p _ _ _. (pear -> ear) -->
+                <div id="ex3-card-1" onclick="speakEx3Sentence(1)" class="sentence-box clickable-phrase bg-white rounded-3xl border-2 border-emerald-200 hover:border-amber-400 p-4 sm:p-5 shadow-sm hover:shadow-lg flex flex-col justify-between gap-3 group">
+                    <div class="flex items-center justify-between gap-3.5">
+                        <div class="flex items-center gap-3 flex-1 min-w-0">
+                            <span class="w-9 h-9 rounded-xl bg-lime-600 text-white font-black text-lg flex items-center justify-center shadow shrink-0 en-text">1</span>
+                            <p class="sentence-text en-text text-xl sm:text-2xl font-black text-slate-900 leading-snug">
+                                I want to eat a p<span id="ex3-blank-1" class="inline-block min-w-[3.4rem] text-center border-b-4 border-dashed border-amber-400 text-cyan-700 mx-0.5">_ _ _</span>.
+                            </p>
+                        </div>
+                        <!-- رسمة الكمثرى الذهبية المنقّطة بالورقة الخضراء والساق البنية مطابقة تماماً للصورة المرفقة -->
+                        <div class="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl bg-gradient-to-br from-amber-50/80 via-white to-lime-50/70 border-2 border-amber-200/80 flex items-center justify-center shrink-0 p-2 shadow-inner">
+                            <svg viewBox="0 0 190 245" preserveAspectRatio="xMidYMid meet" class="w-full h-full animate-float group-hover:scale-105 transition-transform drop-shadow-md">
+                                <defs>
+                                    <radialGradient id="p24PearGold" cx="66%" cy="56%" r="64%">
+                                        <stop offset="0%" stop-color="#fff8b8"/>
+                                        <stop offset="18%" stop-color="#f8dc1c"/>
+                                        <stop offset="52%" stop-color="#e4b606"/>
+                                        <stop offset="82%" stop-color="#c08704"/>
+                                        <stop offset="100%" stop-color="#8b5902"/>
+                                    </radialGradient>
+                                    <radialGradient id="p24PearHighlight" cx="50%" cy="50%" r="50%">
+                                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.78"/>
+                                        <stop offset="55%" stop-color="#fef08a" stop-opacity="0.28"/>
+                                        <stop offset="100%" stop-color="#fef08a" stop-opacity="0"/>
+                                    </radialGradient>
+                                    <linearGradient id="p24PearLeaf" x1="8%" y1="6%" x2="92%" y2="96%">
+                                        <stop offset="0%" stop-color="#3a5a10"/>
+                                        <stop offset="46%" stop-color="#5d9414"/>
+                                        <stop offset="100%" stop-color="#84be22"/>
+                                    </linearGradient>
+                                    <linearGradient id="p24PearStem" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#804320"/>
+                                        <stop offset="55%" stop-color="#5c2b10"/>
+                                        <stop offset="100%" stop-color="#3c1907"/>
+                                    </linearGradient>
+                                    <clipPath id="p24PearBodyClip">
+                                        <path d="M92,62 C112,62 126,80 140,108 C156,136 176,156 174,188 C172,222 138,240 92,240 C44,240 12,220 12,186 C12,154 34,132 45,104 C56,76 72,62 92,62 Z"/>
+                                    </clipPath>
+                                </defs>
+
+                                <!-- الورقة الخضراء المنحنية لأعلى اليسار بعروقها الطبيعية -->
+                                <g>
+                                    <path d="M101,62 C98,44 90,22 74,10 C56,-1 36,0 28,4 C30,24 44,40 64,47 C79,52 91,55 98,64 Z" fill="url(#p24PearLeaf)" stroke="#2e4a0c" stroke-width="1.2" stroke-linejoin="round"/>
+                                    <path d="M30,5 C52,18 78,36 98,60" fill="none" stroke="#c5ef70" stroke-width="1.8" stroke-linecap="round" opacity="0.82"/>
+                                    <g stroke="#a3d944" stroke-width="1" fill="none" opacity="0.7">
+                                        <path d="M44,14 L56,5 M57,23 L73,14 M70,33 L86,25 M82,44 L94,38"/>
+                                        <path d="M48,18 L41,30 M62,28 L55,40 M76,39 L70,48"/>
+                                    </g>
+                                </g>
+
+                                <!-- الساق الخشبية البنية المقوّسة لأعلى اليمين -->
+                                <path d="M95,69 C100,53 111,39 125,33 C130,31 135,36 132,41 C120,47 110,58 105,71 Z" fill="url(#p24PearStem)"/>
+                                <ellipse cx="129" cy="36" rx="4.4" ry="3" transform="rotate(-32 129 36)" fill="#3b1806"/>
+
+                                <!-- جسم الكمثرى الذهبية المشرقة -->
+                                <path d="M92,62 C112,62 126,80 140,108 C156,136 176,156 174,188 C172,222 138,240 92,240 C44,240 12,220 12,186 C12,154 34,132 45,104 C56,76 72,62 92,62 Z" fill="url(#p24PearGold)"/>
+
+                                <g clip-path="url(#p24PearBodyClip)">
+                                    <!-- تجويف الساق العلوي -->
+                                    <ellipse cx="99" cy="67" rx="16" ry="5" fill="#9a6300" opacity="0.58"/>
+                                    <!-- بقع الإضاءة الحريرية اللامعة على الخد العلوي والبطن -->
+                                    <ellipse cx="115" cy="92" rx="16" ry="22" transform="rotate(-14 115 92)" fill="url(#p24PearHighlight)"/>
+                                    <ellipse cx="132" cy="162" rx="34" ry="40" transform="rotate(-18 132 162)" fill="url(#p24PearHighlight)"/>
+                                    <!-- تظليل دافئ على الحافة اليسرى والسفلية لعمق ثلاثي الأبعاد -->
+                                    <path d="M12,174 C18,214 54,236 96,236 C134,236 162,218 172,192 C164,228 134,244 92,244 C44,244 10,222 12,174 Z" fill="#6b3b09" opacity="0.42"/>
+                                    <path d="M45,104 C32,134 18,156 22,188 C24,206 36,222 52,230 C28,220 10,202 10,180 C10,152 28,128 45,104 Z" fill="#a87904" opacity="0.32"/>
+
+                                    <!-- النقاط البنية الدقيقة الطبيعية المنتشرة على قشرة الكمثرى -->
+                                    <g fill="#754106" opacity="0.62">
+                                        <circle cx="68" cy="78" r="1.5"/><circle cx="84" cy="73" r="1.7"/><circle cx="76" cy="90" r="1.5"/>
+                                        <circle cx="58" cy="102" r="1.8"/><circle cx="92" cy="98" r="1.4"/><circle cx="122" cy="94" r="1.5"/>
+                                        <circle cx="64" cy="116" r="1.7"/><circle cx="86" cy="114" r="1.9"/><circle cx="106" cy="110" r="1.5"/>
+                                        <circle cx="130" cy="112" r="1.6"/><circle cx="48" cy="132" r="1.8"/><circle cx="74" cy="134" r="1.6"/>
+                                        <circle cx="96" cy="130" r="1.9"/><circle cx="118" cy="128" r="1.5"/><circle cx="144" cy="132" r="1.7"/>
+                                        <circle cx="36" cy="152" r="1.7"/><circle cx="58" cy="150" r="1.9"/><circle cx="82" cy="148" r="1.6"/>
+                                        <circle cx="106" cy="146" r="1.7"/><circle cx="134" cy="148" r="1.4"/><circle cx="156" cy="154" r="1.7"/>
+                                        <circle cx="28" cy="176" r="1.9"/><circle cx="50" cy="172" r="1.7"/><circle cx="74" cy="168" r="2"/>
+                                        <circle cx="96" cy="168" r="1.6"/><circle cx="122" cy="172" r="1.5"/><circle cx="152" cy="176" r="1.8"/>
+                                        <circle cx="38" cy="196" r="2"/><circle cx="62" cy="192" r="1.7"/><circle cx="86" cy="188" r="1.9"/>
+                                        <circle cx="110" cy="190" r="1.8"/><circle cx="136" cy="194" r="1.9"/><circle cx="158" cy="196" r="1.6"/>
+                                        <circle cx="54" cy="212" r="1.9"/><circle cx="78" cy="210" r="2"/><circle cx="102" cy="210" r="1.7"/>
+                                        <circle cx="126" cy="212" r="1.9"/><circle cx="144" cy="210" r="1.6"/>
+                                        <circle cx="68" cy="225" r="1.8"/><circle cx="94" cy="227" r="1.9"/><circle cx="118" cy="224" r="1.7"/>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div id="ex3-choices-1" onclick="event.stopPropagation()" class="flex items-center justify-center gap-2.5 pt-1">
+                        <button type="button" onclick="checkEx3Answer(1, 'ere', 'ear')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-pink-100 hover:bg-pink-600 hover:text-white text-pink-900 font-black text-base border-2 border-pink-300 shadow-[0_3px_0_#f9a8d4]">ere</button>
+                        <button type="button" onclick="checkEx3Answer(1, 'ear', 'ear')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-cyan-100 hover:bg-cyan-600 hover:text-white text-cyan-900 font-black text-base border-2 border-cyan-300 shadow-[0_3px_0_#67e8f9]">ear</button>
+                        <button type="button" onclick="checkEx3Answer(1, 'air', 'ear')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-sky-100 hover:bg-sky-600 hover:text-white text-sky-900 font-black text-base border-2 border-sky-300 shadow-[0_3px_0_#7dd3fc]">air</button>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 border-t border-slate-100 pt-2 text-center">أريد أن آكل حبة كمثرى (<span class="en-text">pear</span>).</p>
+                </div>
+
+                <!-- 2. Look at this p _ _ _ of shoes. (pair -> air) -->
+                <div id="ex3-card-2" onclick="speakEx3Sentence(2)" class="sentence-box clickable-phrase bg-white rounded-3xl border-2 border-emerald-200 hover:border-amber-400 p-4 sm:p-5 shadow-sm hover:shadow-lg flex flex-col justify-between gap-3 group">
+                    <div class="flex items-center justify-between gap-3.5">
+                        <div class="flex items-center gap-3 flex-1 min-w-0">
+                            <span class="w-9 h-9 rounded-xl bg-sky-600 text-white font-black text-lg flex items-center justify-center shadow shrink-0 en-text">2</span>
+                            <p class="sentence-text en-text text-xl sm:text-2xl font-black text-slate-900 leading-snug">
+                                Look at this p<span id="ex3-blank-2" class="inline-block min-w-[3.4rem] text-center border-b-4 border-dashed border-amber-400 text-sky-700 mx-0.5">_ _ _</span> of shoes.
+                            </p>
+                        </div>
+                        <!-- رسمة زوج أحذية أوكسفورد البرتقالية الذهبية بأربطتها وبطانتها التركوازية مطابقة تماماً للصورة المرفقة -->
+                        <div class="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl bg-gradient-to-br from-teal-50/75 via-white to-amber-50/70 border-2 border-sky-200/80 flex items-center justify-center shrink-0 p-1.5 shadow-inner">
+                            <svg viewBox="0 0 290 212" preserveAspectRatio="xMidYMid meet" class="w-full h-full animate-float-delayed group-hover:scale-105 transition-transform drop-shadow-md">
+                                <defs>
+                                    <linearGradient id="p24ShoeGold" x1="15%" y1="5%" x2="85%" y2="95%">
+                                        <stop offset="0%" stop-color="#ffc03d"/>
+                                        <stop offset="48%" stop-color="#f79c18"/>
+                                        <stop offset="100%" stop-color="#dd7609"/>
+                                    </linearGradient>
+                                    <linearGradient id="p24ShoeShade" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#f59e0b"/>
+                                        <stop offset="100%" stop-color="#c25e06"/>
+                                    </linearGradient>
+                                    <linearGradient id="p24ShoeLining" x1="10%" y1="0%" x2="90%" y2="100%">
+                                        <stop offset="0%" stop-color="#48b8a8"/>
+                                        <stop offset="65%" stop-color="#298278"/>
+                                        <stop offset="100%" stop-color="#195c55"/>
+                                    </linearGradient>
+                                    <linearGradient id="p24ShoeSoleBrown" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" stop-color="#8b5c4d"/>
+                                        <stop offset="100%" stop-color="#5d382e"/>
+                                    </linearGradient>
+                                </defs>
+
+                                <!-- 1. الحذاء الأيسر الخلفي (Oxford Shoe - Left) -->
+                                <g stroke="#141418" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+                                    <!-- النعل البني السميك -->
+                                    <path d="M12,148 C4,166 20,180 62,178 C108,176 142,154 170,114 L194,70 L188,62 L14,140 Z" fill="url(#p24ShoeSoleBrown)"/>
+                                    <path d="M10,156 C16,170 46,174 88,164 C118,156 142,138 164,110" fill="none" stroke="#3b2019" stroke-width="2"/>
+                                    <!-- جسم الحذاء البرتقالي الذهبي اللامع -->
+                                    <path d="M14,146 C12,124 34,108 58,92 L104,28 C112,18 126,18 138,24 L170,6 C182,2 194,10 194,30 L194,64 C174,98 144,132 108,156 C72,174 24,172 14,146 Z" fill="url(#p24ShoeGold)"/>
+                                    <!-- البطانة الداخلية التركوازية -->
+                                    <path d="M136,24 C150,14 172,5 184,10 C190,18 184,42 168,48 C154,48 144,36 136,24 Z" fill="url(#p24ShoeLining)"/>
+                                    <path d="M150,36 C162,28 176,22 186,26" fill="none" stroke="#141418" stroke-width="2"/>
+                                    <!-- اللسان التركوازي خلف الأربطة -->
+                                    <path d="M84,78 L112,32 L126,38 L98,84 Z" fill="url(#p24ShoeLining)"/>
+                                    <!-- خياطة مقدمة الحذاء (Cap-Toe) واللوح الجانبي -->
+                                    <path d="M36,112 C62,110 90,124 102,152 M42,107 C68,105 96,119 108,148" fill="none" stroke="#141418" stroke-width="2.1"/>
+                                    <path d="M62,88 C86,88 112,98 128,112" fill="none" stroke="#141418" stroke-width="2.2"/>
+                                    <path d="M68,84 C90,84 114,94 128,106" fill="none" stroke="#141418" stroke-width="1.3" stroke-dasharray="2.5 3"/>
+                                    <!-- لمعات بيضاء لامعة على الجلد -->
+                                    <path d="M24,136 C34,120 50,114 66,120" fill="none" stroke="#ffffff" stroke-width="2.8" opacity="0.9"/>
+                                    <path d="M32,157 C54,163 78,159 94,149" fill="none" stroke="#ffffff" stroke-width="2.4" opacity="0.88"/>
+                                    <!-- حلقات الأربطة المعدنية -->
+                                    <g fill="#f8fafc" stroke="#141418" stroke-width="1.4">
+                                        <circle cx="109" cy="82" r="2.8"/><circle cx="115" cy="70" r="2.8"/><circle cx="122" cy="58" r="2.8"/>
+                                    </g>
+                                    <!-- الأربطة التركوازية المتقاطعة والمنسدلة -->
+                                    <g fill="none" stroke="#141418" stroke-width="6.2">
+                                        <path d="M82,74 Q98,74 109,82"/><path d="M88,61 Q104,61 115,69"/><path d="M95,48 Q110,48 122,57"/>
+                                        <path d="M110,32 C92,28 78,48 76,66 L58,82"/>
+                                        <path d="M110,32 C126,28 136,52 140,104"/>
+                                        <path d="M112,32 C126,34 138,44 146,54"/>
+                                    </g>
+                                    <g fill="none" stroke="#45c4b0" stroke-width="3.4">
+                                        <path d="M82,74 Q98,74 109,82"/><path d="M88,61 Q104,61 115,69"/><path d="M95,48 Q110,48 122,57"/>
+                                        <path d="M110,32 C92,28 78,48 76,66 L58,82"/>
+                                        <path d="M110,32 C126,28 136,52 140,104"/>
+                                        <path d="M112,32 C126,34 138,44 146,54"/>
+                                    </g>
+                                </g>
+
+                                <!-- 2. الحذاء الأيمن الأمامي (Oxford Shoe - Right) -->
+                                <g stroke="#141418" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+                                    <!-- النعل البني السميك والكعب الخلفي -->
+                                    <path d="M100,174 C92,192 112,206 158,204 C202,202 234,178 256,136 L282,102 L282,78 L272,76 L104,166 Z" fill="url(#p24ShoeSoleBrown)"/>
+                                    <polygon points="256,132 282,98 280,115 264,138" fill="#6b4238"/>
+                                    <path d="M99,182 C108,198 144,200 186,188 C218,176 242,154 258,124" fill="none" stroke="#3b2019" stroke-width="2.2"/>
+                                    <!-- جسم الحذاء الأمامي البرتقالي الذهبي -->
+                                    <path d="M102,172 C100,148 122,130 146,112 L184,48 C192,36 206,36 218,42 L254,18 C268,12 280,20 280,44 L280,84 C262,120 236,158 200,182 C164,200 114,198 102,172 Z" fill="url(#p24ShoeGold)"/>
+                                    <!-- البطانة الداخلية التركوازية -->
+                                    <path d="M218,40 C234,26 258,16 270,22 C276,32 270,58 252,64 C238,64 226,52 218,40 Z" fill="url(#p24ShoeLining)"/>
+                                    <path d="M234,52 C248,42 262,36 272,40" fill="none" stroke="#141418" stroke-width="2"/>
+                                    <!-- اللسان التركوازي -->
+                                    <path d="M166,102 L194,52 L208,58 L180,108 Z" fill="url(#p24ShoeLining)"/>
+                                    <!-- خطوط الخياطة المزدوجة على مقدمة الحذاء والجانب -->
+                                    <path d="M126,136 C152,134 180,150 192,178 M132,131 C158,129 186,145 198,174" fill="none" stroke="#141418" stroke-width="2.2"/>
+                                    <path d="M150,110 C174,110 202,122 216,132 C228,110 248,96 264,106" fill="none" stroke="#141418" stroke-width="2.3"/>
+                                    <path d="M154,106 C178,106 202,116 216,126 C228,104 248,90 264,100" fill="none" stroke="#141418" stroke-width="1.3" stroke-dasharray="2.5 3"/>
+                                    <!-- لمعات بيضاء لامعة واضحة على الجلد -->
+                                    <path d="M114,160 C124,144 138,138 154,144" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.92"/>
+                                    <path d="M124,182 C150,188 182,182 218,154" fill="none" stroke="#ffffff" stroke-width="2.6" opacity="0.9"/>
+                                    <line x1="250" y1="90" x2="260" y2="70" stroke="#ffffff" stroke-width="2.6" opacity="0.88"/>
+                                    <!-- حلقات الأربطة المعدنية -->
+                                    <g fill="#f8fafc" stroke="#141418" stroke-width="1.4">
+                                        <circle cx="192" cy="108" r="2.8"/><circle cx="198" cy="95" r="2.8"/><circle cx="205" cy="82" r="2.8"/>
+                                    </g>
+                                    <!-- الأربطة التركوازية المتقاطعة والربطة الطويلة المنسدلة -->
+                                    <g fill="none" stroke="#141418" stroke-width="6.4">
+                                        <path d="M164,96 Q180,96 192,106"/><path d="M170,83 Q186,83 198,93"/><path d="M177,70 Q192,70 205,80"/>
+                                        <path d="M192,54 C172,50 154,72 138,94"/>
+                                        <path d="M192,54 C212,50 222,80 228,148"/>
+                                        <path d="M194,54 C214,56 226,68 236,68"/>
+                                        <path d="M198,56 C216,72 226,90 236,104"/>
+                                    </g>
+                                    <g fill="none" stroke="#45c4b0" stroke-width="3.6">
+                                        <path d="M164,96 Q180,96 192,106"/><path d="M170,83 Q186,83 198,93"/><path d="M177,70 Q192,70 205,80"/>
+                                        <path d="M192,54 C172,50 154,72 138,94"/>
+                                        <path d="M192,54 C212,50 222,80 228,148"/>
+                                        <path d="M194,54 C214,56 226,68 236,68"/>
+                                        <path d="M198,56 C216,72 226,90 236,104"/>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div id="ex3-choices-2" onclick="event.stopPropagation()" class="flex items-center justify-center gap-2.5 pt-1">
+                        <button type="button" onclick="checkEx3Answer(2, 'ere', 'air')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-pink-100 hover:bg-pink-600 hover:text-white text-pink-900 font-black text-base border-2 border-pink-300 shadow-[0_3px_0_#f9a8d4]">ere</button>
+                        <button type="button" onclick="checkEx3Answer(2, 'ear', 'air')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-cyan-100 hover:bg-cyan-600 hover:text-white text-cyan-900 font-black text-base border-2 border-cyan-300 shadow-[0_3px_0_#67e8f9]">ear</button>
+                        <button type="button" onclick="checkEx3Answer(2, 'air', 'air')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-sky-100 hover:bg-sky-600 hover:text-white text-sky-900 font-black text-base border-2 border-sky-300 shadow-[0_3px_0_#7dd3fc]">air</button>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 border-t border-slate-100 pt-2 text-center">انظر إلى زوج الأحذية هذا (<span class="en-text">pair</span>).</p>
+                </div>
+
+                <!-- 3. I'd like to sit on that ch _ _ _. (chair -> air) -->
+                <div id="ex3-card-3" onclick="speakEx3Sentence(3)" class="sentence-box clickable-phrase bg-white rounded-3xl border-2 border-emerald-200 hover:border-amber-400 p-4 sm:p-5 shadow-sm hover:shadow-lg flex flex-col justify-between gap-3 group">
+                    <div class="flex items-center justify-between gap-3.5">
+                        <div class="flex items-center gap-3 flex-1 min-w-0">
+                            <span class="w-9 h-9 rounded-xl bg-amber-500 text-white font-black text-lg flex items-center justify-center shadow shrink-0 en-text">3</span>
+                            <p class="sentence-text en-text text-xl sm:text-2xl font-black text-slate-900 leading-snug">
+                                I'd like to sit on that ch<span id="ex3-blank-3" class="inline-block min-w-[3.4rem] text-center border-b-4 border-dashed border-amber-400 text-sky-700 mx-0.5">_ _ _</span>.
+                            </p>
+                        </div>
+                        <!-- رسمة الطفل المبتسم بشعره البرتقالي الجالس على الكرسي الخشبي مطابقة تماماً للصورة المرفقة -->
+                        <div class="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl bg-gradient-to-br from-amber-50/75 via-white to-sky-50/70 border-2 border-amber-200/80 flex items-center justify-center shrink-0 p-1.5 shadow-inner">
+                            <svg viewBox="0 0 220 245" preserveAspectRatio="xMidYMid meet" class="w-full h-full animate-float group-hover:scale-105 transition-transform drop-shadow-md">
+                                <!-- الظل الأزرق الرمادي البيضاوي أسفل الكرسي والحذاءين -->
+                                <ellipse cx="110" cy="224" rx="84" ry="13" fill="#8ca6bc" opacity="0.88"/>
+
+                                <!-- الكرسي الخشبي البني (المسند المقوس والمقعد والأرجل الأربع) -->
+                                <g stroke="#18181b" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+                                    <!-- مسند الكرسي الخشبي المقوس -->
+                                    <path d="M120,96 C146,96 168,106 174,120 L155,174 L146,172 L162,122 C156,112 140,106 120,106 Z" fill="#cb7c63"/>
+                                    <!-- أرجل الكرسي الخشبية الأربع -->
+                                    <rect x="82" y="176" width="9.5" height="39" fill="#a85e49"/>
+                                    <rect x="139" y="176" width="9.5" height="41" fill="#a85e49"/>
+                                    <rect x="147" y="176" width="9.5" height="48" fill="#cb7c63"/>
+                                    <!-- مقعد الكرسي الخشبي -->
+                                    <path d="M78,167 L154,165 C161,167 161,179 154,182 L78,182 Z" fill="#cb7c63"/>
+                                    <line x1="78" y1="175" x2="158" y2="175" stroke="#8a4431" stroke-width="2.2"/>
+                                </g>
+
+                                <!-- الطفل الكرتوني اللطيف الجالس على الكرسي -->
+                                <g stroke="#18181b" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+                                    <!-- الحذاء الأيسر البرتقالي الذهبي بنعله ومقدمته البيضاء -->
+                                    <path d="M64,202 C50,208 44,218 52,224 C60,228 80,218 88,206 L79,198 Z" fill="#f5a623"/>
+                                    <path d="M50,217 C54,211 61,209 65,215 C63,221 54,225 50,217 Z" fill="#ffffff"/>
+                                    <path d="M52,223 C62,227 78,217 87,208" fill="none" stroke="#ffffff" stroke-width="3.2"/>
+                                    <path d="M65,208 L70,212 M71,204 L76,208" stroke="#18181b" stroke-width="2.2"/>
+
+                                    <!-- الحذاء الأيمن البرتقالي الذهبي بنعله ومقدمته البيضاء -->
+                                    <path d="M92,205 C78,214 74,224 84,229 C96,233 114,220 118,207 L107,200 Z" fill="#f5a623"/>
+                                    <path d="M79,222 C84,216 92,215 96,221 C92,227 84,229 79,222 Z" fill="#ffffff"/>
+                                    <path d="M84,228 C96,231 111,220 117,209" fill="none" stroke="#ffffff" stroke-width="3.2"/>
+                                    <path d="M95,212 L100,216 M101,208 L106,212" stroke="#18181b" stroke-width="2.2"/>
+
+                                    <!-- الجوربان الرماديان الفاتحان -->
+                                    <rect x="68" y="196" width="12" height="7" fill="#cbd5e1"/>
+                                    <rect x="98" y="200" width="13" height="7" fill="#cbd5e1"/>
+
+                                    <!-- البنطال الجينز الأزرق المثني في وضع الجلوس بثنيتيه السفليتين -->
+                                    <path d="M90,148 L58,159 C50,163 50,174 54,185 L64,202 L80,198 L74,171 L94,165 Z" fill="#4f749c"/>
+                                    <path d="M139,148 L98,148 C86,152 84,165 88,178 L98,203 L114,203 L110,171 L139,167 Z" fill="#5e87b3"/>
+                                    <rect x="62" y="195" width="19" height="7.5" rx="3.2" transform="rotate(-12 71 198)" fill="#7da5ce"/>
+                                    <rect x="96" y="198" width="20" height="7.5" rx="3.2" fill="#7da5ce"/>
+
+                                    <!-- القميص البولو المخطط بالأصفر والتركوازي والياقة الصفراء الفاتحة -->
+                                    <path d="M92,107 L132,105 L152,124 L154,150 L94,150 L96,131 L80,144 L71,136 C78,120 84,112 92,107 Z" fill="#f5c249"/>
+                                    <path d="M95,127 L141,125 L142,136 L96,138 Z" fill="#5aa196"/>
+                                    <path d="M95,143 L145,142 L145,150 L95,150 Z" fill="#5aa196"/>
+                                    <path d="M77,127 L92,129 L88,138 L73,136 Z" fill="#5aa196"/>
+                                    <path d="M137,123 L154,125 L156,135 L139,133 Z" fill="#5aa196"/>
+                                    <!-- الذراعان ويداه المستريحتان بهدوء -->
+                                    <path d="M75,140 L86,157 L94,150 L86,138 Z" fill="#f8d5b8"/>
+                                    <path d="M150,140 L139,163 C133,170 124,170 122,163 C122,157 130,155 137,155 L141,138 Z" fill="#f8d5b8"/>
+                                    <path d="M126,161 L126,167 M131,161 L131,167 M136,160 L136,166" stroke="#18181b" stroke-width="2.2"/>
+                                    <!-- ياقة البولو الصفراء الفاتحة وزرها الصغير -->
+                                    <path d="M98,105 L109,117 L120,105 L127,103 L120,118 L109,113 L100,118 Z" fill="#e9e294"/>
+                                    <line x1="109" y1="113" x2="109" y2="120" stroke="#18181b" stroke-width="3.2"/>
+
+                                    <!-- الرأس الكرتوني اللطيف والأذنان والشعر البرتقالي الكثيف -->
+                                    <circle cx="67" cy="76" r="9.5" fill="#f8d5b8"/>
+                                    <circle cx="152" cy="72" r="12" fill="#f8d5b8"/>
+                                    <path d="M150,68 C154,67 156,72 152,76 M149,72 L152,72" fill="none" stroke="#18181b" stroke-width="2.2"/>
+                                    <ellipse cx="108" cy="70" rx="40" ry="35" fill="#f8d5b8"/>
+                                    <!-- الخدود الوردية المستديرة اللطيفة -->
+                                    <circle cx="80" cy="78" r="6.2" fill="#f4978e" stroke="none" opacity="0.82"/>
+                                    <circle cx="127" cy="77" r="6.2" fill="#f4978e" stroke="none" opacity="0.82"/>
+                                    <!-- العينان والحاجبان والأنف والابتسامة الهادئة -->
+                                    <ellipse cx="89" cy="67" rx="3" ry="4.4" fill="#18181b" stroke="none"/>
+                                    <ellipse cx="120" cy="67" rx="3" ry="4.4" fill="#18181b" stroke="none"/>
+                                    <path d="M83,54 Q88,51 93,54 M116,53 Q121,50 126,54" fill="none" stroke="#c2591a" stroke-width="2.6"/>
+                                    <path d="M99,71 C95,73 95,79 101,79" fill="none" stroke="#18181b" stroke-width="2.6"/>
+                                    <path d="M97,87 Q105,92 113,86" fill="none" stroke="#18181b" stroke-width="2.6"/>
+                                    <!-- الشعر البرتقالي المشرق بتموجاته وخصلاته الجانبية -->
+                                    <path d="M67,64 C59,58 59,51 65,47 C56,41 56,32 65,32 C80,21 97,6 120,8 C135,10 146,17 150,24 C156,19 161,24 156,30 C167,35 171,50 162,67 C158,60 148,58 141,66 C139,55 135,47 130,43 C122,49 109,52 101,49 L109,41 C95,47 78,47 69,43 C69,49 69,58 67,64 Z" fill="#f2741f"/>
+                                    <path d="M79,23 C97,13 120,11 138,19" fill="none" stroke="#fbbf24" stroke-width="3.6" stroke-linecap="round" opacity="0.7"/>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div id="ex3-choices-3" onclick="event.stopPropagation()" class="flex items-center justify-center gap-2.5 pt-1">
+                        <button type="button" onclick="checkEx3Answer(3, 'ere', 'air')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-pink-100 hover:bg-pink-600 hover:text-white text-pink-900 font-black text-base border-2 border-pink-300 shadow-[0_3px_0_#f9a8d4]">ere</button>
+                        <button type="button" onclick="checkEx3Answer(3, 'ear', 'air')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-cyan-100 hover:bg-cyan-600 hover:text-white text-cyan-900 font-black text-base border-2 border-cyan-300 shadow-[0_3px_0_#67e8f9]">ear</button>
+                        <button type="button" onclick="checkEx3Answer(3, 'air', 'air')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-sky-100 hover:bg-sky-600 hover:text-white text-sky-900 font-black text-base border-2 border-sky-300 shadow-[0_3px_0_#7dd3fc]">air</button>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 border-t border-slate-100 pt-2 text-center">أود أن أجلس على ذلك الكرسي (<span class="en-text">chair</span>).</p>
+                </div>
+
+                <!-- 4. He's w _ _ _ ing a blue coat. (wearing -> ear) -->
+                <div id="ex3-card-4" onclick="speakEx3Sentence(4)" class="sentence-box clickable-phrase bg-white rounded-3xl border-2 border-emerald-200 hover:border-amber-400 p-4 sm:p-5 shadow-sm hover:shadow-lg flex flex-col justify-between gap-3 group">
+                    <div class="flex items-center justify-between gap-3.5">
+                        <div class="flex items-center gap-3 flex-1 min-w-0">
+                            <span class="w-9 h-9 rounded-xl bg-teal-600 text-white font-black text-lg flex items-center justify-center shadow shrink-0 en-text">4</span>
+                            <p class="sentence-text en-text text-xl sm:text-2xl font-black text-slate-900 leading-snug">
+                                He's w<span id="ex3-blank-4" class="inline-block min-w-[3.4rem] text-center border-b-4 border-dashed border-amber-400 text-cyan-700 mx-0.5">_ _ _</span>ing a blue coat.
+                            </p>
+                        </div>
+                        <!-- رسمة الولد المبتسم يرتدي المعطف الأزرق السماوي بحوافه الخضراء النعناعية مطابقة تماماً للصورة المرفقة -->
+                        <div class="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl bg-gradient-to-br from-cyan-50/80 via-white to-emerald-50/70 border-2 border-cyan-200/80 flex items-center justify-center shrink-0 p-1.5 shadow-inner overflow-hidden">
+                            <svg viewBox="0 0 220 240" preserveAspectRatio="xMidYMid meet" class="w-full h-full animate-float-delayed group-hover:scale-105 transition-transform drop-shadow-md">
+                                <defs>
+                                    <linearGradient id="p24CoatBlue" x1="15%" y1="0%" x2="85%" y2="100%">
+                                        <stop offset="0%" stop-color="#64c3d3"/>
+                                        <stop offset="55%" stop-color="#4ba7b8"/>
+                                        <stop offset="100%" stop-color="#378999"/>
+                                    </linearGradient>
+                                    <linearGradient id="p24CoatMint" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#a2e4aa"/>
+                                        <stop offset="100%" stop-color="#76c580"/>
+                                    </linearGradient>
+                                    <linearGradient id="p24BoyRedHair" x1="20%" y1="0%" x2="80%" y2="100%">
+                                        <stop offset="0%" stop-color="#c9542b"/>
+                                        <stop offset="100%" stop-color="#8f2e12"/>
+                                    </linearGradient>
+                                    <linearGradient id="p24CoatShirt" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#f2aa8c"/>
+                                        <stop offset="100%" stop-color="#df8c6c"/>
+                                    </linearGradient>
+                                </defs>
+
+                                <g stroke="#1e293b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+                                    <!-- البنطال الرمادي الداكن بالأسفل -->
+                                    <path d="M58,212 L144,204 L150,236 L58,236 Z" fill="#4b5563"/>
+                                    <line x1="102" y1="210" x2="102" y2="236" stroke="#1e293b" stroke-width="2.4"/>
+                                    <path d="M90,224 L112,222" stroke="#1e293b" stroke-width="1.8"/>
+
+                                    <!-- القميص الداخلي البرتقالي الفاتح (السلموني) مع طيات طبيعية -->
+                                    <path d="M76,112 L118,110 L132,206 L78,216 Z" fill="url(#p24CoatShirt)"/>
+                                    <path d="M92,166 C103,157 112,148 119,136 M98,178 C108,171 116,164 122,154" fill="none" stroke="#a65233" stroke-width="2"/>
+
+                                    <!-- الياقة والقبعة الخلفية الخضراء النعناعية المضلّعة للمعطف -->
+                                    <path d="M26,99 C26,86 45,84 70,97 L98,70 C108,65 119,70 116,87 L84,114 Z" fill="url(#p24CoatMint)"/>
+                                    <path d="M32,95 C47,93 62,97 74,105 M96,75 L106,92 M103,72 L111,88" fill="none" stroke="#3f7d47" stroke-width="1.8"/>
+
+                                    <!-- الجانب الأيمن من المعطف الأزرق مع الكم الفارغ المتدلي للأيمن أثناء ارتدائه -->
+                                    <path d="M114,75 C142,49 174,45 196,64 C213,81 217,114 204,132 L180,125 C185,108 180,93 168,91 C159,91 153,98 150,108 L161,173 C165,183 161,194 150,200 L129,209 L114,131 Z" fill="url(#p24CoatBlue)"/>
+                                    <path d="M168,68 C162,78 156,88 150,96" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+                                    <!-- السوار الأخضر المضلّع لطرف الكم الأيمن والحاشية السفلية اليمنى -->
+                                    <path d="M180,123 L204,130 L195,147 C186,145 178,139 174,134 Z" fill="url(#p24CoatMint)"/>
+                                    <path d="M183,125 L178,136 M190,128 L185,140 M197,130 L191,143" stroke="#3f7d47" stroke-width="1.8"/>
+                                    <path d="M128,205 L159,190 L163,213 L130,228 Z" fill="url(#p24CoatMint)"/>
+                                    <path d="M136,203 L138,222 M144,199 L146,218 M152,195 L154,214" stroke="#3f7d47" stroke-width="1.8"/>
+
+                                    <!-- الجانب الأيسر من المعطف الأزرق والسحاب الأبيض -->
+                                    <path d="M28,99 C26,124 33,167 37,205 L41,224 L83,224 L81,123 Z" fill="url(#p24CoatBlue)"/>
+                                    <!-- شريطا السحاب الأبيض النظيفان على الجانبين -->
+                                    <line x1="81" y1="131" x2="83" y2="219" stroke="#ffffff" stroke-width="4"/>
+                                    <line x1="115" y1="129" x2="128" y2="205" stroke="#ffffff" stroke-width="4"/>
+                                    <!-- الحاشية السفلية اليسرى الخضراء المضلّعة -->
+                                    <path d="M37,217 L83,217 L83,234 L39,234 Z" fill="url(#p24CoatMint)"/>
+                                    <path d="M47,217 L47,234 M57,217 L57,234 M66,217 L66,234 M75,217 L75,234" stroke="#3f7d47" stroke-width="1.8"/>
+
+                                    <!-- الذراع اليسرى المثنية للداخل وهي تشد كتف المعطف الأزرق -->
+                                    <path d="M30,108 C28,133 47,150 77,148 C96,144 108,131 119,115 L100,98 C89,111 79,117 70,117 C64,106 49,99 30,108 Z" fill="url(#p24CoatBlue)"/>
+                                    <!-- السوار الأخضر المضلّع لليد اليسرى -->
+                                    <path d="M98,96 C106,89 115,85 119,92 L130,108 C128,119 119,125 110,121 Z" fill="url(#p24CoatMint)"/>
+                                    <path d="M104,94 L115,117 M111,91 L122,114" stroke="#3f7d47" stroke-width="1.8"/>
+                                    <!-- قبضة اليد الدافئة تشد كتف المعطف الأزرق -->
+                                    <path d="M117,89 L130,70 C138,66 147,70 147,81 C145,92 136,100 127,100 Z" fill="#fed7aa"/>
+
+                                    <!-- رأس الولد السعيد المبتسم بشعره البني المحمر وعينيه الواسعتين -->
+                                    <g>
+                                        <!-- الأذنان -->
+                                        <circle cx="28" cy="79" r="8.5" fill="#fed7aa"/>
+                                        <circle cx="100" cy="56" r="8" fill="#fed7aa"/>
+                                        <!-- الوجه المستدير اللطيف المائل قليلاً لليسار -->
+                                        <ellipse cx="64" cy="62" rx="36" ry="37" transform="rotate(-18 64 62)" fill="#fed7aa"/>
+                                        <!-- الشعر البني المحمر الكثيف -->
+                                        <path d="M22,70 C9,51 10,24 31,12 C50,1 67,3 77,10 L81,3 C88,12 98,25 102,43 C102,48 98,52 94,50 C88,39 81,29 73,23 C56,31 35,38 26,50 C24,56 26,62 28,67 Z" fill="url(#p24BoyRedHair)"/>
+                                        <path d="M26,29 C39,16 56,12 71,14" fill="none" stroke="#ea580c" stroke-width="2.6" opacity="0.68"/>
+                                        <!-- الحاجبان والعينان الكرتونيتان الواسعتان اللامعتان -->
+                                        <path d="M33,50 Q40,41 48,43 M65,37 Q73,31 82,35" fill="none" stroke="#1e293b" stroke-width="2.6"/>
+                                        <ellipse cx="45" cy="60" rx="9.5" ry="11.5" transform="rotate(-14 45 60)" fill="#ffffff"/>
+                                        <circle cx="49" cy="63" r="4" fill="#1e293b"/>
+                                        <circle cx="48" cy="61.5" r="1.5" fill="#ffffff" stroke="none"/>
+
+                                        <ellipse cx="75" cy="51" rx="9.5" ry="11.5" transform="rotate(-14 75 51)" fill="#ffffff"/>
+                                        <circle cx="74" cy="55" r="4" fill="#1e293b"/>
+                                        <circle cx="73" cy="53.5" r="1.5" fill="#ffffff" stroke="none"/>
+                                        <!-- الأنف الصغير والابتسامة الدافئة الواسعة -->
+                                        <path d="M60,63 C61,59 67,59 68,62" fill="none" stroke="#9a3412" stroke-width="2.2"/>
+                                        <path d="M52,79 C65,83 78,76 86,66" fill="none" stroke="#1e293b" stroke-width="2.4"/>
+                                        <path d="M51,77 L54,81 M84,64 L88,67" stroke="#1e293b" stroke-width="1.8"/>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div id="ex3-choices-4" onclick="event.stopPropagation()" class="flex items-center justify-center gap-2.5 pt-1">
+                        <button type="button" onclick="checkEx3Answer(4, 'ere', 'ear')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-pink-100 hover:bg-pink-600 hover:text-white text-pink-900 font-black text-base border-2 border-pink-300 shadow-[0_3px_0_#f9a8d4]">ere</button>
+                        <button type="button" onclick="checkEx3Answer(4, 'ear', 'ear')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-cyan-100 hover:bg-cyan-600 hover:text-white text-cyan-900 font-black text-base border-2 border-cyan-300 shadow-[0_3px_0_#67e8f9]">ear</button>
+                        <button type="button" onclick="checkEx3Answer(4, 'air', 'ear')" class="tactile-btn en-text px-4 py-1.5 rounded-xl bg-sky-100 hover:bg-sky-600 hover:text-white text-sky-900 font-black text-base border-2 border-sky-300 shadow-[0_3px_0_#7dd3fc]">air</button>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500 border-t border-slate-100 pt-2 text-center">هو يرتدي (<span class="en-text">wearing</span>) معطفاً أزرق.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الرابع: Advice Time (وقت الحكمة) -->
+        <!-- ========================================== -->
+        <section id="advice-time-box" onclick="speakAdviceTime()" class="sentence-box clickable-phrase bg-gradient-to-r from-amber-100 via-yellow-50 to-orange-100 rounded-[2rem] shadow-lg border-2 border-amber-400 p-5 sm:p-6 relative overflow-hidden">
+            <div dir="ltr" class="flex flex-col md:flex-row items-center justify-between gap-5 text-center">
+                <!-- رسمة الأم / المعلمة السعودية (يسار كما في كتاب الطالب) -->
+                <div class="w-24 h-24 rounded-full bg-white/90 border-2 border-amber-300 shadow-md overflow-hidden flex items-center justify-center shrink-0">
+                    <svg viewBox="0 0 110 110" class="w-full h-full">
+                        <rect width="110" height="110" fill="#fef3c7"/>
+                        <!-- العباءة والحجاب الأسود الأنيق -->
+                        <path d="M16,110 C20,76 34,62 55,62 C76,62 90,76 94,110 Z" fill="#1e293b"/>
+                        <path d="M26,76 C22,38 36,16 55,16 C74,16 88,38 84,76 L76,94 L34,94 Z" fill="#0f172a"/>
+                        <!-- الوجه الهادئ والنظارة -->
+                        <ellipse cx="55" cy="54" rx="18" ry="21" fill="#fde0c2"/>
+                        <rect x="40" y="47" width="13" height="9" rx="3" fill="#ffffff" fill-opacity="0.4" stroke="#334155" stroke-width="1.8"/>
+                        <rect x="57" y="47" width="13" height="9" rx="3" fill="#ffffff" fill-opacity="0.4" stroke="#334155" stroke-width="1.8"/>
+                        <line x1="53" y1="51" x2="57" y2="51" stroke="#334155" stroke-width="1.8"/>
+                        <circle cx="46.5" cy="51.5" r="2" fill="#0f172a"/>
+                        <circle cx="63.5" cy="51.5" r="2" fill="#0f172a"/>
+                        <path d="M49,63 Q55,67 61,63" fill="none" stroke="#9a3412" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                </div>
+
+                <!-- نص الحكمة في المنتصف -->
+                <div class="flex-1 space-y-2.5">
+                    <span class="inline-flex items-center gap-1.5 bg-gradient-to-r from-rose-600 to-orange-500 text-white font-black text-xs sm:text-sm px-4 py-1 rounded-full uppercase tracking-wider shadow-sm en-text">
+                        <i class="fa-solid fa-heart-pulse text-amber-200"></i>
+                        Advice Time
+                    </span>
+                    <p class="sentence-text en-text text-xl sm:text-2xl md:text-3xl font-black text-slate-900 leading-snug">
+                        "A <span class="text-teal-700">healthy mind</span> needs a <span class="text-rose-600">healthy body</span>."
+                    </p>
+                    <p dir="rtl" class="text-sm sm:text-base font-bold text-amber-950">
+                        «العقل السليم يحتاج إلى جسم سليم» — حافظ على صحتك بالرياضة والغذاء المفيد!
+                    </p>
+                    <button type="button" onclick="event.stopPropagation(); speakAdviceTime()" class="tactile-btn inline-flex items-center gap-2 bg-white hover:bg-amber-50 text-amber-800 border-2 border-amber-300 px-4 py-1.5 rounded-full text-xs font-black shadow-sm">
+                        <i class="fa-solid fa-volume-high text-amber-600"></i>
+                        <span dir="rtl">استمع للحكمة</span>
+                    </button>
+                </div>
+
+                <!-- رسمة الأب / المعلم السعودي بالشماغ والنظارة (يمين كما في كتاب الطالب) -->
+                <div class="w-24 h-24 rounded-full bg-white/90 border-2 border-amber-300 shadow-md overflow-hidden flex items-center justify-center shrink-0">
+                    <svg viewBox="0 0 110 110" class="w-full h-full">
+                        <rect width="110" height="110" fill="#fef3c7"/>
+                        <!-- الثوب الأبيض -->
+                        <path d="M16,110 C20,82 36,74 55,74 C74,74 90,82 94,110 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+                        <line x1="55" y1="78" x2="55" y2="108" stroke="#cbd5e1" stroke-width="2"/>
+                        <!-- الشماغ السعودي الأحمر والأبيض والعقال الأسود -->
+                        <path d="M24,84 C20,40 34,16 55,16 C76,16 90,40 86,84 L74,90 L36,90 Z" fill="#ffffff" stroke="#e11d48" stroke-width="1.6"/>
+                        <path d="M28,44 L82,44 M26,56 L84,56 M26,68 L84,68" stroke="#e11d48" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.72"/>
+                        <path d="M32,26 C46,20 64,20 78,26" fill="none" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+                        <!-- الوجه والنظارة واللحية الخفيفة -->
+                        <ellipse cx="55" cy="54" rx="17" ry="20" fill="#f5cfa8"/>
+                        <path d="M40,58 C42,72 68,72 70,58 C66,68 44,68 40,58 Z" fill="#334155" opacity="0.85"/>
+                        <rect x="41" y="47" width="12" height="8" rx="3" fill="#ffffff" fill-opacity="0.45" stroke="#1e293b" stroke-width="1.8"/>
+                        <rect x="57" y="47" width="12" height="8" rx="3" fill="#ffffff" fill-opacity="0.45" stroke="#1e293b" stroke-width="1.8"/>
+                        <line x1="53" y1="51" x2="57" y2="51" stroke="#1e293b" stroke-width="1.8"/>
+                        <circle cx="47" cy="51" r="1.9" fill="#0f172a"/>
+                        <circle cx="63" cy="51" r="1.9" fill="#0f172a"/>
+                        <path d="M50,62 Q55,65 60,62" fill="none" stroke="#7c2d12" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- شارة رقم الصفحة والوحدة: UNIT 3 • PAGE 24 -->
+        <!-- ========================================== -->
+        <div class="flex justify-center pt-1">
+            <div dir="ltr" onclick="speakText('Unit 3, Page 24. Phonics.')" title="اضغط للاستماع لرقم الصفحة" class="clickable-phrase bg-[#fffbeb] border-2 border-amber-200 rounded-3xl p-3.5 sm:px-7 shadow-md inline-flex items-center gap-4">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-teal-600 via-cyan-600 to-sky-600 text-white font-black text-2xl flex items-center justify-center shadow-md shrink-0 en-text">
+                    24
+                </div>
+                <div class="text-left">
+                    <div class="en-text text-lg sm:text-xl font-black text-teal-900 tracking-wide flex items-center gap-1.5">
+                        <span>UNIT 3</span>
+                        <span class="text-teal-500">•</span>
+                        <span>PAGE <span class="text-teal-600">24</span></span>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-amber-800 mt-0.5 flex items-center gap-1.5">
+                        <i class="fa-solid fa-book-open text-teal-600"></i>
+                        <span>صفحة ٢٤ • كتاب الطالب</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- تذييل تعليمي -->
+    <footer class="max-w-7xl mx-auto px-4 pt-8 pb-4 text-center">
+        <div class="bg-white/90 border border-teal-200/80 rounded-2xl py-3 px-6 inline-flex flex-wrap items-center justify-center gap-3 shadow-sm text-xs sm:text-sm text-slate-600">
+            <span class="en-text font-extrabold text-teal-700 tracking-wide">LANGUA LEARN</span>
+            <span class="text-slate-300">•</span>
+            <span class="font-bold text-slate-700">جميع الحقوق محفوظة للأستاذ: ماجد سعد السويهري</span>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- البرمجة التفاعلية ونظام الصوت التعليمي الهادئ -->
+    <!-- ========================================== -->
+    <script>
+        // ==========================================
+        // نظام النجوم والمؤثرات التشجيعية اللطيفة
+        // ==========================================
+        const completedTasks = new Set();
+        const TOTAL_TASKS = 12; // 4 في التمرين 1 + 3 في التمرين 2 + 4 في التمرين 3 + 1 في Advice Time
+
+        function markTaskCompleted(taskKey) {
+            const wasNew = !completedTasks.has(taskKey);
+            completedTasks.add(taskKey);
+            updateStarsUI();
+            if (wasNew && completedTasks.size === TOTAL_TASKS) {
+                launchConfetti(52);
+                playCelebrationChime(true);
+                showToast('رائع يا بطل! أكملت جميع تمارين الصوتيات وحصلت على 12/12 نجمة! 🌟');
+            } else if (wasNew) {
+                playCelebrationChime(false);
+            }
+        }
+
+        function removeTaskCompleted(taskKey) {
+            completedTasks.delete(taskKey);
+            updateStarsUI();
+        }
+
+        function updateStarsUI() {
+            const scoreEl = document.getElementById('stars-score-text');
+            const barEl = document.getElementById('stars-progress-bar');
+            const pillEl = document.getElementById('star-progress-pill');
+            const count = completedTasks.size;
+            if (scoreEl) scoreEl.textContent = `${count} / ${TOTAL_TASKS}`;
+            if (barEl) barEl.style.width = `${Math.round((count / TOTAL_TASKS) * 100)}%`;
+            if (pillEl) {
+                pillEl.classList.remove('pop-success');
+                void pillEl.offsetWidth;
+                pillEl.classList.add('pop-success');
+            }
+        }
+
+        let audioCtx = null;
+        function playCelebrationChime(isGrand = false) {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const notes = isGrand ? [523.25, 659.25, 783.99, 1046.5] : [587.33, 880];
+                const now = audioCtx.currentTime;
+                notes.forEach((freq, idx) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+                    gain.gain.setValueAtTime(0.001, now + idx * 0.08);
+                    gain.gain.exponentialRampToValueAtTime(0.08, now + idx * 0.08 + 0.02);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.28);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now + idx * 0.08);
+                    osc.stop(now + idx * 0.08 + 0.3);
+                });
+            } catch (e) {}
+        }
+
+        function playGentleTryAgainTone() {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const now = audioCtx.currentTime;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(280, now);
+                osc.frequency.exponentialRampToValueAtTime(210, now + 0.18);
+                gain.gain.setValueAtTime(0.06, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(now);
+                osc.stop(now + 0.22);
+            } catch (e) {}
+        }
+
+        function launchConfetti(count = 26) {
+            const colors = ['#0d9488', '#f59e0b', '#e11d48', '#2563eb', '#84cc16', '#facc15'];
+            for (let i = 0; i < count; i++) {
+                const piece = document.createElement('div');
+                piece.className = 'confetti-piece';
+                piece.style.left = `${Math.random() * 100}vw`;
+                piece.style.backgroundColor = colors[i % colors.length];
+                piece.style.animationDelay = `${Math.random() * 0.5}s`;
+                piece.style.animationDuration = `${1.9 + Math.random() * 1.2}s`;
+                document.body.appendChild(piece);
+                setTimeout(() => piece.remove(), 3400);
+            }
+        }
+
+        // ==========================================
+        // دالة مساعدة لرسم خطوط التوصيل SVG
+        // ==========================================
+        function drawMatchLines(boardId, svgId, matchedSet, prefix, colorsMap) {
+            const board = document.getElementById(boardId);
+            const svg = document.getElementById(svgId);
+            if (!board || !svg) return;
+
+            const boardRect = board.getBoundingClientRect();
+            svg.innerHTML = '';
+
+            matchedSet.forEach(word => {
+                const picEl = document.getElementById(`${prefix}-pic-${word}`);
+                const wordEl = document.getElementById(`${prefix}-word-${word}`);
+                if (!picEl || !wordEl) return;
+
+                const picRect = picEl.getBoundingClientRect();
+                const wordRect = wordEl.getBoundingClientRect();
+
+                const x1 = (picRect.left + picRect.width / 2) - boardRect.left;
+                const y1 = picRect.bottom - boardRect.top;
+                const x2 = (wordRect.left + wordRect.width / 2) - boardRect.left;
+                const y2 = wordRect.top - boardRect.top;
+                const midY = (y1 + y2) / 2;
+
+                const color = colorsMap[word] || '#0d9488';
+
+                const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                path.setAttribute('d', `M ${x1} ${y1} C ${x1} ${midY}, ${x2} ${midY}, ${x2} ${y2}`);
+                path.setAttribute('fill', 'none');
+                path.setAttribute('stroke', color);
+                path.setAttribute('stroke-width', '4');
+                path.setAttribute('stroke-linecap', 'round');
+                path.setAttribute('opacity', '0.88');
+                path.setAttribute('class', 'match-svg-line');
+                svg.appendChild(path);
+
+                [{ cx: x1, cy: y1 }, { cx: x2, cy: y2 }].forEach(pt => {
+                    const dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+                    dot.setAttribute('cx', pt.cx);
+                    dot.setAttribute('cy', pt.cy);
+                    dot.setAttribute('r', '5.5');
+                    dot.setAttribute('fill', color);
+                    dot.setAttribute('stroke', '#ffffff');
+                    dot.setAttribute('stroke-width', '2');
+                    svg.appendChild(dot);
+                });
+            });
+        }
+
+        // ==========================================
+        // التمرين 1: التوصيل الصوتي (oy / oi) — بدون إجابة تلقائية
+        // ==========================================
+        const ex1Words = ['toy', 'coin', 'boy', 'point'];
+        const ex1Arabic = { toy: 'لعبة', coin: 'عملة معدنية', boy: 'ولد', point: 'يشير' };
+        const ex1IPA = { toy: '/tɔɪ/', coin: '/kɔɪn/', boy: '/bɔɪ/', point: '/pɔɪnt/' };
+        const ex1Colors = { toy: '#f97316', coin: '#0d9488', boy: '#65a30d', point: '#0284c7' };
+
+        let selectedEx1Word = null;
+        let selectedEx1Pic = null;
+        const matchedEx1 = new Set();
+
+        function clearEx1Selections() {
+            selectedEx1Word = null;
+            selectedEx1Pic = null;
+            document.querySelectorAll('.ex1-word-btn').forEach(b => b.classList.remove('selected-match-card'));
+            ex1Words.forEach(w => {
+                const p = document.getElementById(`ex1-pic-${w}`);
+                if (p) p.classList.remove('selected-match-card');
+            });
+        }
+
+        function drawEx1Lines() {
+            drawMatchLines('ex1-match-board', 'ex1-lines-svg', matchedEx1, 'ex1', ex1Colors);
+        }
+
+        function selectEx1Word(word) {
+            if (matchedEx1.has(word)) {
+                speakVocabWord(word, `${word.charAt(0).toUpperCase() + word.slice(1)}.`, `ex1-pic-${word}`, ex1IPA[word]);
+                return;
+            }
+            const btn = document.getElementById(`ex1-word-${word}`);
+
+            if (selectedEx1Pic) {
+                const picCard = document.getElementById(`ex1-pic-${selectedEx1Pic}`);
+                if (btn) btn.classList.remove('shake', 'pop-success');
+
+                if (selectedEx1Pic === word) {
+                    clearEx1Selections();
+                    completeEx1Match(word);
+                    if (picCard) picCard.classList.add('pop-success');
+                    markTaskCompleted(`ex1-${word}`);
+                    speakVocabWord(word, `Awesome! ${word}.`, `ex1-pic-${word}`, ex1IPA[word]);
+                    showToast(`ممتاز! تم توصيل كلمة (${word}) بصورتها! ⭐`);
+                } else {
+                    playGentleTryAgainTone();
+                    if (btn) { void btn.offsetWidth; btn.classList.add('shake'); }
+                    speakText('Try again!');
+                    showToast(`كلمة (${word}) لا تطابق الصورة المختارة — حاول مرة أخرى!`);
+                }
+                return;
+            }
+
+            clearEx1Selections();
+            selectedEx1Word = word;
+            if (btn) btn.classList.add('selected-match-card');
+            speakVocabWord(word, `${word.charAt(0).toUpperCase() + word.slice(1)}.`, null, ex1IPA[word]);
+            showToast(`تم اختيار كلمة (${word})! اضغط الآن على صورتها في الأعلى.`);
+        }
+
+        function handleEx1PictureClick(picWord, cardEl) {
+            if (matchedEx1.has(picWord)) {
+                speakVocabWord(picWord, `${picWord.charAt(0).toUpperCase() + picWord.slice(1)}.`, `ex1-pic-${picWord}`, ex1IPA[picWord]);
+                return;
+            }
+            cardEl.classList.remove('shake', 'pop-success');
+
+            if (!selectedEx1Word) {
+                clearEx1Selections();
+                selectedEx1Pic = picWord;
+                cardEl.classList.add('selected-match-card');
+                showToast('تم اختيار الصورة! اضغط الآن على الكلمة الصحيحة لها في الأسفل.');
+                return;
+            }
+
+            if (selectedEx1Word === picWord) {
+                clearEx1Selections();
+                completeEx1Match(picWord);
+                cardEl.classList.add('pop-success');
+                markTaskCompleted(`ex1-${picWord}`);
+                speakVocabWord(picWord, `Awesome! ${picWord}.`, `ex1-pic-${picWord}`, ex1IPA[picWord]);
+                showToast(`ممتاز! تم توصيل كلمة (${picWord}) بصورتها! ⭐`);
+            } else {
+                playGentleTryAgainTone();
+                void cardEl.offsetWidth;
+                cardEl.classList.add('shake');
+                speakText('Try again!');
+                showToast(`هذه ليست صورة (${selectedEx1Word}) — حاول مرة أخرى!`);
+            }
+        }
+
+        function completeEx1Match(word) {
+            matchedEx1.add(word);
+            const pic = document.getElementById(`ex1-pic-${word}`);
+            const badge = document.getElementById(`ex1-pic-badge-${word}`);
+            const btn = document.getElementById(`ex1-word-${word}`);
+            const lbl = document.getElementById(`ex1-word-label-${word}`);
+
+            if (pic) {
+                pic.classList.remove('selected-match-card', 'border-slate-200');
+                pic.classList.add('border-emerald-400', 'bg-emerald-50/60');
+            }
+            if (badge) {
+                badge.textContent = `${word} ✓`;
+                badge.className = 'inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-emerald-500 text-white text-xs font-extrabold en-text shadow-sm';
+            }
+            if (btn) {
+                btn.classList.remove('selected-match-card', 'border-slate-200', 'bg-white');
+                btn.classList.add('bg-emerald-50', 'border-emerald-400');
+            }
+            if (lbl) {
+                lbl.textContent = `${ex1Arabic[word]} ✓`;
+                lbl.className = 'block text-xs font-extrabold text-emerald-700 mt-0.5';
+            }
+            const countEl = document.getElementById('ex1-match-count');
+            if (countEl) countEl.textContent = `${matchedEx1.size} / 4`;
+            drawEx1Lines();
+        }
+
+        function solveAllEx1() {
+            clearEx1Selections();
+            ex1Words.forEach(w => {
+                completeEx1Match(w);
+                completedTasks.add(`ex1-${w}`);
+            });
+            updateStarsUI();
+            playAllEx1Words();
+        }
+
+        function resetEx1() {
+            stopAudio();
+            clearEx1Selections();
+            ex1Words.forEach(w => {
+                matchedEx1.delete(w);
+                removeTaskCompleted(`ex1-${w}`);
+                const pic = document.getElementById(`ex1-pic-${w}`);
+                const badge = document.getElementById(`ex1-pic-badge-${w}`);
+                const btn = document.getElementById(`ex1-word-${w}`);
+                const lbl = document.getElementById(`ex1-word-label-${w}`);
+                if (pic) {
+                    pic.classList.remove('border-emerald-400', 'bg-emerald-50/60', 'pop-success', 'selected-match-card');
+                    pic.classList.add('border-slate-200');
+                }
+                if (badge) {
+                    badge.textContent = '?';
+                    badge.className = 'inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-slate-100 text-slate-500 text-xs font-extrabold en-text';
+                }
+                if (btn) {
+                    btn.classList.remove('selected-match-card', 'bg-emerald-50', 'border-emerald-400');
+                    btn.classList.add('bg-white', 'border-slate-200');
+                }
+                if (lbl) {
+                    lbl.textContent = ex1Arabic[w];
+                    lbl.className = 'block text-xs font-bold text-slate-500 mt-0.5';
+                }
+            });
+            const countEl = document.getElementById('ex1-match-count');
+            if (countEl) countEl.textContent = '0 / 4';
+            drawEx1Lines();
+            showToast('تمت إعادة التمرين الأول للتدريب من جديد!');
+        }
+
+        async function playAllEx1Words() {
+            const seq = ex1Words.map(w => ({
+                text: `${w.charAt(0).toUpperCase() + w.slice(1)}.`,
+                displayLabel: `${w}  ${ex1IPA[w]}`,
+                cardId: `ex1-pic-${w}`,
+                isVocab: true
+            }));
+            await playSpeechSequence(seq);
+        }
+
+        // ==========================================
+        // التمرين 2: التوصيل الصوتي (ere / air / ear) — بدون إجابة تلقائية
+        // ==========================================
+        const ex2Words = ['where', 'hair', 'bear'];
+        const ex2Arabic = { where: 'أين', hair: 'شعر', bear: 'دب' };
+        const ex2IPA = { where: '/weər/', hair: '/heər/', bear: '/beər/' };
+        const ex2Colors = { where: '#db2777', hair: '#0284c7', bear: '#b45309' };
+
+        let selectedEx2Word = null;
+        let selectedEx2Pic = null;
+        const matchedEx2 = new Set();
+
+        function clearEx2Selections() {
+            selectedEx2Word = null;
+            selectedEx2Pic = null;
+            document.querySelectorAll('.ex2-word-btn').forEach(b => b.classList.remove('selected-match-card'));
+            ex2Words.forEach(w => {
+                const p = document.getElementById(`ex2-pic-${w}`);
+                if (p) p.classList.remove('selected-match-card');
+            });
+        }
+
+        function drawEx2Lines() {
+            drawMatchLines('ex2-match-board', 'ex2-lines-svg', matchedEx2, 'ex2', ex2Colors);
+        }
+
+        function selectEx2Word(word) {
+            if (matchedEx2.has(word)) {
+                speakVocabWord(word, `${word.charAt(0).toUpperCase() + word.slice(1)}.`, `ex2-pic-${word}`, ex2IPA[word]);
+                return;
+            }
+            const btn = document.getElementById(`ex2-word-${word}`);
+
+            if (selectedEx2Pic) {
+                const picCard = document.getElementById(`ex2-pic-${selectedEx2Pic}`);
+                if (btn) btn.classList.remove('shake', 'pop-success');
+
+                if (selectedEx2Pic === word) {
+                    clearEx2Selections();
+                    completeEx2Match(word);
+                    if (picCard) picCard.classList.add('pop-success');
+                    markTaskCompleted(`ex2-${word}`);
+                    speakVocabWord(word, `Awesome! ${word}.`, `ex2-pic-${word}`, ex2IPA[word]);
+                    showToast(`ممتاز! تم توصيل كلمة (${word}) بصورتها! ⭐`);
+                } else {
+                    playGentleTryAgainTone();
+                    if (btn) { void btn.offsetWidth; btn.classList.add('shake'); }
+                    speakText('Try again!');
+                    showToast(`كلمة (${word}) لا تطابق الصورة المختارة — حاول مرة أخرى!`);
+                }
+                return;
+            }
+
+            clearEx2Selections();
+            selectedEx2Word = word;
+            if (btn) btn.classList.add('selected-match-card');
+            speakVocabWord(word, `${word.charAt(0).toUpperCase() + word.slice(1)}.`, null, ex2IPA[word]);
+            showToast(`تم اختيار كلمة (${word})! اضغط الآن على صورتها في الأعلى.`);
+        }
+
+        function handleEx2PictureClick(picWord, cardEl) {
+            if (matchedEx2.has(picWord)) {
+                speakVocabWord(picWord, `${picWord.charAt(0).toUpperCase() + picWord.slice(1)}.`, `ex2-pic-${picWord}`, ex2IPA[picWord]);
+                return;
+            }
+            cardEl.classList.remove('shake', 'pop-success');
+
+            if (!selectedEx2Word) {
+                clearEx2Selections();
+                selectedEx2Pic = picWord;
+                cardEl.classList.add('selected-match-card');
+                showToast('تم اختيار الصورة! اضغط الآن على الكلمة الصحيحة لها في الأسفل.');
+                return;
+            }
+
+            if (selectedEx2Word === picWord) {
+                clearEx2Selections();
+                completeEx2Match(picWord);
+                cardEl.classList.add('pop-success');
+                markTaskCompleted(`ex2-${picWord}`);
+                speakVocabWord(picWord, `Awesome! ${picWord}.`, `ex2-pic-${picWord}`, ex2IPA[picWord]);
+                showToast(`ممتاز! تم توصيل كلمة (${picWord}) بصورتها! ⭐`);
+            } else {
+                playGentleTryAgainTone();
+                void cardEl.offsetWidth;
+                cardEl.classList.add('shake');
+                speakText('Try again!');
+                showToast(`هذه ليست صورة (${selectedEx2Word}) — حاول مرة أخرى!`);
+            }
+        }
+
+        function completeEx2Match(word) {
+            matchedEx2.add(word);
+            const pic = document.getElementById(`ex2-pic-${word}`);
+            const badge = document.getElementById(`ex2-pic-badge-${word}`);
+            const btn = document.getElementById(`ex2-word-${word}`);
+            const lbl = document.getElementById(`ex2-word-label-${word}`);
+
+            if (pic) {
+                pic.classList.remove('selected-match-card', 'border-slate-200');
+                pic.classList.add('border-emerald-400', 'bg-emerald-50/60');
+            }
+            if (badge) {
+                badge.textContent = `${word} ✓`;
+                badge.className = 'inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-emerald-500 text-white text-xs font-extrabold en-text shadow-sm';
+            }
+            if (btn) {
+                btn.classList.remove('selected-match-card', 'border-slate-200', 'bg-white');
+                btn.classList.add('bg-emerald-50', 'border-emerald-400');
+            }
+            if (lbl) {
+                lbl.textContent = `${ex2Arabic[word]} ✓`;
+                lbl.className = 'block text-xs font-extrabold text-emerald-700 mt-0.5';
+            }
+            const countEl = document.getElementById('ex2-match-count');
+            if (countEl) countEl.textContent = `${matchedEx2.size} / 3`;
+            drawEx2Lines();
+        }
+
+        function solveAllEx2() {
+            clearEx2Selections();
+            ex2Words.forEach(w => {
+                completeEx2Match(w);
+                completedTasks.add(`ex2-${w}`);
+            });
+            updateStarsUI();
+            playAllEx2Words();
+        }
+
+        function resetEx2() {
+            stopAudio();
+            clearEx2Selections();
+            ex2Words.forEach(w => {
+                matchedEx2.delete(w);
+                removeTaskCompleted(`ex2-${w}`);
+                const pic = document.getElementById(`ex2-pic-${w}`);
+                const badge = document.getElementById(`ex2-pic-badge-${w}`);
+                const btn = document.getElementById(`ex2-word-${w}`);
+                const lbl = document.getElementById(`ex2-word-label-${w}`);
+                if (pic) {
+                    pic.classList.remove('border-emerald-400', 'bg-emerald-50/60', 'pop-success', 'selected-match-card');
+                    pic.classList.add('border-slate-200');
+                }
+                if (badge) {
+                    badge.textContent = '?';
+                    badge.className = 'inline-flex items-center justify-center text-center leading-none min-w-[2.25rem] h-7 px-3 rounded-full bg-slate-100 text-slate-500 text-xs font-extrabold en-text';
+                }
+                if (btn) {
+                    btn.classList.remove('selected-match-card', 'bg-emerald-50', 'border-emerald-400');
+                    btn.classList.add('bg-white', 'border-slate-200');
+                }
+                if (lbl) {
+                    lbl.textContent = ex2Arabic[w];
+                    lbl.className = 'block text-xs font-bold text-slate-500 mt-0.5';
+                }
+            });
+            const countEl = document.getElementById('ex2-match-count');
+            if (countEl) countEl.textContent = '0 / 3';
+            drawEx2Lines();
+            showToast('تمت إعادة التمرين الثاني للتدريب من جديد!');
+        }
+
+        async function playAllEx2Words() {
+            const seq = ex2Words.map(w => ({
+                text: `${w.charAt(0).toUpperCase() + w.slice(1)}.`,
+                displayLabel: `${w}  ${ex2IPA[w]}`,
+                cardId: `ex2-pic-${w}`,
+                isVocab: true
+            }));
+            await playSpeechSequence(seq);
+        }
+
+        // ==========================================
+        // التمرين 3: Write ere, ear, or air. (بدون إجابة تلقائية)
+        // ==========================================
+        const ex3Config = {
+            1: { full: 'I want to eat a pear.', answer: 'ear', word: 'pear' },
+            2: { full: 'Look at this pair of shoes.', answer: 'air', word: 'pair' },
+            3: { full: "I'd like to sit on that chair.", answer: 'air', word: 'chair' },
+            4: { full: "He's wearing a blue coat.", answer: 'ear', word: 'wearing' }
+        };
+        const solvedEx3 = new Set();
+
+        function speakEx3Sentence(num) {
+            const item = ex3Config[num];
+            if (!item) return;
+            speakText(item.full, null, false, `ex3-card-${num}`);
+        }
+
+        async function playAllEx3Sentences() {
+            const seq = [1, 2, 3, 4].map(n => ({
+                text: `${n}. ${ex3Config[n].full}`,
+                cardId: `ex3-card-${n}`
+            }));
+            await playSpeechSequence(seq);
+        }
+
+        function checkEx3Answer(num, chosen, correct) {
+            const card = document.getElementById(`ex3-card-${num}`);
+            const blank = document.getElementById(`ex3-blank-${num}`);
+            const choices = document.getElementById(`ex3-choices-${num}`);
+            const item = ex3Config[num];
+            if (!card || !blank || !item) return;
+
+            card.classList.remove('shake', 'pop-success');
+
+            if (chosen === correct) {
+                solvedEx3.add(num);
+                blank.textContent = correct;
+                blank.classList.remove('border-b-4', 'border-dashed', 'border-amber-400');
+                blank.classList.add('text-emerald-600');
+                card.classList.remove('border-emerald-200');
+                card.classList.add('border-emerald-400', 'bg-emerald-50/45', 'pop-success');
+                if (choices) choices.classList.add('hidden');
+
+                const countEl = document.getElementById('ex3-solved-count');
+                if (countEl) countEl.textContent = `${solvedEx3.size} / 4`;
+
+                markTaskCompleted(`ex3-${num}`);
+                speakText(`Great job! ${item.full}`, null, false, `ex3-card-${num}`);
+                showToast(`أحسنت! الكلمة الصحيحة هي: ${item.word} ⭐`);
+            } else {
+                playGentleTryAgainTone();
+                void card.offsetWidth;
+                card.classList.add('shake');
+                speakText(`Try again! ${item.word}.`);
+                showToast(`جرّب اختياراً آخر لإكمال كلمة (${item.word})!`);
+            }
+        }
+
+        function solveAllEx3() {
+            [1, 2, 3, 4].forEach(n => {
+                const item = ex3Config[n];
+                solvedEx3.add(n);
+                completedTasks.add(`ex3-${n}`);
+                const card = document.getElementById(`ex3-card-${n}`);
+                const blank = document.getElementById(`ex3-blank-${n}`);
+                const choices = document.getElementById(`ex3-choices-${n}`);
+                if (blank) {
+                    blank.textContent = item.answer;
+                    blank.classList.remove('border-b-4', 'border-dashed', 'border-amber-400');
+                    blank.classList.add('text-emerald-600');
+                }
+                if (card) {
+                    card.classList.remove('border-emerald-200');
+                    card.classList.add('border-emerald-400', 'bg-emerald-50/45');
+                }
+                if (choices) choices.classList.add('hidden');
+            });
+            const countEl = document.getElementById('ex3-solved-count');
+            if (countEl) countEl.textContent = '4 / 4';
+            updateStarsUI();
+            playAllEx3Sentences();
+        }
+
+        function resetEx3() {
+            stopAudio();
+            [1, 2, 3, 4].forEach(n => {
+                solvedEx3.delete(n);
+                removeTaskCompleted(`ex3-${n}`);
+                const card = document.getElementById(`ex3-card-${n}`);
+                const blank = document.getElementById(`ex3-blank-${n}`);
+                const choices = document.getElementById(`ex3-choices-${n}`);
+                if (blank) {
+                    blank.textContent = '_ _ _';
+                    blank.classList.add('border-b-4', 'border-dashed', 'border-amber-400');
+                    blank.classList.remove('text-emerald-600');
+                }
+                if (card) {
+                    card.classList.remove('border-emerald-400', 'bg-emerald-50/45', 'pop-success', 'shake');
+                    card.classList.add('border-emerald-200');
+                }
+                if (choices) choices.classList.remove('hidden');
+            });
+            const countEl = document.getElementById('ex3-solved-count');
+            if (countEl) countEl.textContent = '0 / 4';
+            showToast('تمت إعادة فراغات التمرين الثالث للتدريب من جديد!');
+        }
+
+        // ==========================================
+        // Advice Time
+        // ==========================================
+        function speakAdviceTime() {
+            markTaskCompleted('advice-time');
+            speakText('Advice Time. A healthy mind needs a healthy body.', null, false, 'advice-time-box');
+        }
+
+        // ==========================================
+        // نظام الصوت التعليمي الهادئ للمعلمة (مطابق 100% للملفات السابقة)
+        // ==========================================
+        let preferMaleTeacher = false;
+        let isSlowTrainingMode = false;
+        let isSequencePlaying = false;
+        let activeTimeouts = [];
+        let speechSessionCounter = 0;
+
+        function getCurrentSpeechRate() {
+            return isSlowTrainingMode ? 0.65 : 0.76;
+        }
+
+        function showLiveReadingToast(txt) {
+            const toast = document.getElementById('liveReadingToast');
+            const wordEl = document.getElementById('toastWord');
+            const rateEl = document.getElementById('toastRateLabel');
+            if (rateEl) rateEl.innerText = `Calm Educational Voice (${getCurrentSpeechRate()}x):`;
+            if (wordEl) wordEl.innerText = txt;
+            if (toast) {
+                toast.classList.remove('opacity-0', 'translate-y-8');
+                toast.classList.add('opacity-100', 'translate-y-0');
+            }
+        }
+
+        function hideLiveReadingToast() {
+            const toast = document.getElementById('liveReadingToast');
+            if (toast) {
+                toast.classList.add('opacity-0', 'translate-y-8');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }
+        }
+
+        function toggleSpeechSpeed() {
+            isSlowTrainingMode = !isSlowTrainingMode;
+            const speedLabel = document.getElementById('speed-label');
+            if (speedLabel) {
+                speedLabel.textContent = isSlowTrainingMode ? 'بطيء جداً (0.65x)' : 'هادئ (0.76x)';
+            }
+            showToast(isSlowTrainingMode ? 'تم تفعيل النطق البطيء جداً للتدريب!' : 'تم تفعيل الصوت التعليمي الهادئ (0.76x)!');
+        }
+
+        function changeTeacherVoice(voiceMode) {
+            preferMaleTeacher = (voiceMode === 'calm-male');
+            stopAudio();
+            speakText("Hello! Let's practice phonics together.");
+            showToast(preferMaleTeacher ? 'تم تفعيل صوت المعلم الهادئ' : 'تم تفعيل صوت المعلمة الهادئة');
+        }
+
+        function findCalmEducationalVoice(voicesList, preferMale = false) {
+            if (!voicesList || voicesList.length === 0) return null;
+            const enVoices = voicesList.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+            const pool = enVoices.length > 0 ? enVoices : voicesList;
+
+            const femalePriority = [
+                'emma online (natural)',
+                'ava online (natural)',
+                'jenny online (natural)',
+                'aria online (natural)',
+                'michelle online (natural)',
+                'ana online (natural)',
+                'clara online (natural)',
+                'sonia online (natural)',
+                'google uk english female',
+                'google us english',
+                'samantha',
+                'karen',
+                'moira',
+                'tessa'
+            ];
+
+            const malePriority = [
+                'william multilingual',
+                'william online (natural)',
+                'andrew online (natural)',
+                'liam online (natural)',
+                'ryan online (natural)',
+                'daniel',
+                'david',
+                'mark'
+            ];
+
+            const listToCheck = preferMale ? [...malePriority, ...femalePriority] : [...femalePriority, ...malePriority];
+            for (const key of listToCheck) {
+                const match = pool.find(v => v.name.toLowerCase().includes(key));
+                if (match) return match;
+            }
+            return pool[0] || null;
+        }
+
+        function setSpeakingUI(isSpeaking) {
+            const pulse = document.getElementById('teacher-pulse');
+            const stopBtn = document.getElementById('stop-audio-btn');
+            if (isSpeaking) {
+                if (pulse) pulse.classList.remove('hidden');
+                if (stopBtn) stopBtn.classList.remove('hidden');
+            } else {
+                if (pulse) pulse.classList.add('hidden');
+                if (stopBtn) stopBtn.classList.add('hidden');
+            }
+        }
+
+        function clearHighlights() {
+            document.querySelectorAll('.active-reading-box').forEach(el => {
+                el.classList.remove('active-reading-box');
+            });
+            document.querySelectorAll('.active-reading-text').forEach(el => {
+                el.classList.remove('active-reading-text');
+            });
+        }
+
+        function highlightCardById(cardId) {
+            clearHighlights();
+            if (!cardId) return;
+            const el = document.getElementById(cardId);
+            if (!el) return;
+            el.classList.add('active-reading-box');
+            const innerText = el.querySelector('.sentence-text');
+            if (innerText) innerText.classList.add('active-reading-text');
+            el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function stopAudio() {
+            isSequencePlaying = false;
+            speechSessionCounter++;
+            activeTimeouts.forEach(t => {
+                clearTimeout(t);
+                clearInterval(t);
+            });
+            activeTimeouts = [];
+
+            if ('speechSynthesis' in window) {
+                try {
+                    if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+                        window.speechSynthesis.cancel();
+                    }
+                } catch (e) {}
+            }
+            clearHighlights();
+            hideLiveReadingToast();
+            setSpeakingUI(false);
+        }
+
+        // تنشيط قناة الصوت بصمت تام قبل النطق لمنع اقتصاص الحرف الأول في الكلمات القصيرة
+        function warmUpAudioChannel() {
+            try {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (!Ctx) return;
+                if (!audioCtx) audioCtx = new Ctx();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                gain.gain.setValueAtTime(0.00001, audioCtx.currentTime);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.08);
+            } catch (e) {}
+        }
+
+        function speakVocabWord(displayWord, spokenText, cardId = null, ipa = '', keepSequenceState = false) {
+            const label = ipa ? `${displayWord}  ${ipa}` : displayWord;
+            const vocabRate = isSlowTrainingMode ? 0.72 : 0.84;
+            const vocabPitch = preferMaleTeacher ? 0.96 : 1.0;
+            return speakText(spokenText, null, keepSequenceState, cardId, {
+                displayLabel: label,
+                rateOverride: vocabRate,
+                pitchOverride: vocabPitch
+            });
+        }
+
+        function speakText(text, btnElement = null, keepSequenceState = false, highlightCardId = null, options = null) {
+            return new Promise((resolve) => {
+                try {
+                    let needsCancelDelay = false;
+                    if (!keepSequenceState) {
+                        if ('speechSynthesis' in window && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
+                            needsCancelDelay = true;
+                        }
+                        stopAudio();
+                    }
+
+                    warmUpAudioChannel();
+
+                    const mySession = speechSessionCounter;
+                    const rate = (options && options.rateOverride) ? options.rateOverride : getCurrentSpeechRate();
+                    const pitch = (options && options.pitchOverride) ? options.pitchOverride : (preferMaleTeacher ? 0.94 : 1.04);
+                    const toastText = (options && options.displayLabel) ? options.displayLabel : text;
+
+                    if (highlightCardId) {
+                        highlightCardById(highlightCardId);
+                    } else {
+                        clearHighlights();
+                    }
+                    showLiveReadingToast(toastText);
+                    setSpeakingUI(true);
+
+                    let finished = false;
+                    let safetyTimer = null;
+                    const finishOnce = () => {
+                        if (finished) return;
+                        finished = true;
+                        if (safetyTimer) clearTimeout(safetyTimer);
+                        if (!keepSequenceState && mySession === speechSessionCounter) {
+                            clearHighlights();
+                            hideLiveReadingToast();
+                            setSpeakingUI(false);
+                        }
+                        resolve();
+                    };
+
+                    const words = text.trim().split(/\s+/).filter(Boolean).length;
+                    const safetyMs = Math.max(2200, Math.round((words / rate) * 760) + 1900);
+                    safetyTimer = setTimeout(finishOnce, safetyMs);
+                    activeTimeouts.push(safetyTimer);
+
+                    if (!('speechSynthesis' in window)) {
+                        return;
+                    }
+
+                    const startDelay = needsCancelDelay ? 130 : 65;
+                    const startTimer = setTimeout(() => {
+                        if (mySession !== speechSessionCounter || finished) return;
+                        try {
+                            const voices = window.speechSynthesis.getVoices();
+                            const chosenVoice = findCalmEducationalVoice(voices, preferMaleTeacher);
+
+                            const utterance = new SpeechSynthesisUtterance(text);
+                            window.activeUtteranceRef = utterance;
+                            if (chosenVoice) {
+                                utterance.voice = chosenVoice;
+                                utterance.lang = chosenVoice.lang || 'en-US';
+                            } else {
+                                utterance.lang = 'en-US';
+                            }
+                            utterance.rate = rate;
+                            utterance.pitch = pitch;
+                            utterance.volume = 1.0;
+
+                            utterance.onend = finishOnce;
+                            utterance.onerror = (err) => {
+                                if (err && (err.error === 'canceled' || err.error === 'interrupted')) return;
+                                finishOnce();
+                            };
+
+                            window.speechSynthesis.speak(utterance);
+                        } catch (e) {
+                            finishOnce();
+                        }
+                    }, startDelay);
+                    activeTimeouts.push(startTimer);
+                } catch (err) {
+                    resolve();
+                }
+            });
+        }
+
+        async function playSpeechSequence(list) {
+            stopAudio();
+            isSequencePlaying = true;
+            const mySession = speechSessionCounter;
+
+            try {
+                for (let i = 0; i < list.length; i++) {
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    const item = list[i];
+                    if (item.isVocab) {
+                        await speakVocabWord(item.displayLabel, item.text, item.cardId, '', true);
+                    } else {
+                        await speakText(item.text, null, true, item.cardId);
+                    }
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    if (i < list.length - 1) {
+                        await new Promise(res => {
+                            const t = setTimeout(res, 450);
+                            activeTimeouts.push(t);
+                        });
+                    }
+                }
+            } finally {
+                if (mySession === speechSessionCounter) {
+                    isSequencePlaying = false;
+                    clearHighlights();
+                    hideLiveReadingToast();
+                    setSpeakingUI(false);
+                }
+            }
+        }
+
+        let toastTimer = null;
+        function showToast(message) {
+            const toast = document.getElementById('toast-message');
+            const toastText = document.getElementById('toast-text');
+            if (!toast || !toastText) return;
+
+            toastText.textContent = message;
+            toast.classList.remove('hidden');
+
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        function redrawAllMatchLines() {
+            drawEx1Lines();
+            drawEx2Lines();
+        }
+
+        window.addEventListener('resize', redrawAllMatchLines);
+        window.onload = function () {
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.getVoices();
+                    window.speechSynthesis.onvoiceschanged = () => {
+                        window.speechSynthesis.getVoices();
+                    };
+                } catch (e) {}
+            }
+            setTimeout(redrawAllMatchLines, 120);
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(() => {
+                    setTimeout(redrawAllMatchLines, 60);
+                });
+            }
+        };
+    </script>
+</body>
+</html>
